@@ -116,13 +116,13 @@ The windows 10 IOT is successfully booted. Some basic device information is here
 9.Change the target device to Remote Machine:  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image35.png)  
 
-10.Select your raspberry Pi on the network
+10.Select your raspberry Pi on the network  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image36.png)  
 
-11.Rebuild Solution
+11.Rebuild Solution  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image37.png)  
 
-12.Coding into the MainPage.xaml.cs:
+12.Coding into the MainPage.xaml.cs:  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image38.png)  
 
 ```
