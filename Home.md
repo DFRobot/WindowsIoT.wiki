@@ -11,21 +11,21 @@
 * USB Keyboard
 * USB Mouse
 
-###Hardware Connection:
+###Hardware Connection:  
+![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image1.png)
 
 
 ###Tutorial:
 1.Make sure you are running Windows 10 (version 10.0.10240) or better. Typing “winver” to check the Version.  
-![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image1.png)
-
-2.[Download Visual Studio 2015 Here:](https://www.visualstudio.com/downloads/download-visual-studi-vs)  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image2.png)
 
-3.Install It, remember to select the “Universal Windows App Development Tools”:  
+2.[Download Visual Studio 2015 Here:](https://www.visualstudio.com/downloads/download-visual-studio)  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image3.png)
 
-4.Install Windows IoT Core Project Templates  
+3.Install It, remember to select the “Universal Windows App Development Tools”:  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image4.png)
+
+4.Install Windows IoT Core Project Templates  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image5.png)
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image6.png)
 
