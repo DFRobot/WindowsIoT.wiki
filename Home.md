@@ -100,11 +100,14 @@ The windows 10 IOT is successfully booted. Some basic device information is here
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image32.png)
 
 7.Add following code here:  
+
+```
     <DeviceCapability Name="serialcommunication">
       <Device Id="any">
         <Function Type="name:serialPort"/>
       </Device>
 	</DeviceCapability>
+```
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image33.png)
 
 8.Change the Target to ARM:  
