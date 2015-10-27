@@ -156,7 +156,7 @@ namespace blink
     {
         UsbSerial usb;
         RemoteDevice arduino;
-        private DispatcherTimer loopTimer, setupTimer;
+        private DispatcherTimer loopTimer;//, setupTimer;
         private const int LED_PIN = 13;
         private PinState pinValue;
 
@@ -168,25 +168,24 @@ namespace blink
 
             usb = new UsbSerial("VID_2341", "PID_0043");   //I've written in my device D directly UNO
             arduino = new RemoteDevice(usb);
-
-            usb.ConnectionEstablished += OnConnectionEstablished;
+            arduino.DeviceReady += onDeviceReady;
 
             //SerialConfig.8N1 is the default config for Arduino devices over USB
             usb.begin(57600, SerialConfig.SERIAL_8N1);
         }
-
-        private void OnConnectionEstablished()
+   
+        private void onDeviceReady()
         {
-            System.Diagnostics.Debug.WriteLine("Connection Established");
-            setupTimer = new DispatcherTimer();
-            setupTimer.Tick += setup;
-            setupTimer.Interval = TimeSpan.FromMilliseconds(3000);
-            setupTimer.Start();
+            System.Diagnostics.Debug.WriteLine("Device Ready");
+
+            var action = Dispatcher.RunAsync(Windows.UI.Core.CoreDispatcherPriority.Normal, new Windows.UI.Core.DispatchedHandler(() =>
+            {
+                setup();
+            }));
         }
 
-        private void setup(object sender, object e)
+        private void setup()
         {
-            setupTimer.Stop();
             System.Diagnostics.Debug.WriteLine("Setup");
 
             arduino.pinMode("A0", PinMode.ANALOG);
