@@ -156,7 +156,7 @@ namespace blink
     {
         UsbSerial usb;
         RemoteDevice arduino;
-        private DispatcherTimer timer;
+        private DispatcherTimer loopTimer, setupTimer;
         private const int LED_PIN = 13;
         private PinState pinValue;
 
@@ -164,44 +164,60 @@ namespace blink
         {
             this.InitializeComponent();
 
-            usb = new UsbSerial("VID_2341", "PID_8036");   //I've written in my device D directly
+           // usb = new UsbSerial("VID_2341", "PID_8036");   //I've written in my device D directly Leonardo
 
+            usb = new UsbSerial("VID_2341", "PID_0043");   //I've written in my device D directly UNO
             arduino = new RemoteDevice(usb);
+
             usb.ConnectionEstablished += OnConnectionEstablished;
 
             //SerialConfig.8N1 is the default config for Arduino devices over USB
-            usb.begin(115200, SerialConfig.SERIAL_8N1);
+            usb.begin(57600, SerialConfig.SERIAL_8N1);
         }
 
-        private void Timer_Tick(object sender, object e)
+        private void OnConnectionEstablished()
         {
+            System.Diagnostics.Debug.WriteLine("Connection Established");
+            setupTimer = new DispatcherTimer();
+            setupTimer.Tick += setup;
+            setupTimer.Interval = TimeSpan.FromMilliseconds(3000);
+            setupTimer.Start();
+        }
 
+        private void setup(object sender, object e)
+        {
+            setupTimer.Stop();
+            System.Diagnostics.Debug.WriteLine("Setup");
+
+            arduino.pinMode("A0", PinMode.ANALOG);
+            arduino.pinMode(LED_PIN, PinMode.OUTPUT);
+
+            loopTimer = new DispatcherTimer();
+            loopTimer.Interval = TimeSpan.FromMilliseconds(1000);
+            loopTimer.Tick += loop;
+            loopTimer.Start();
+        }
+
+        private void loop(object sender, object e)
+        {
+            int theValue = arduino.analogRead("A0");
+            System.Diagnostics.Debug.WriteLine(theValue);
             if (pinValue == PinState.HIGH)
             {
                 arduino.digitalWrite(LED_PIN, PinState.LOW);
+                System.Diagnostics.Debug.WriteLine("OFF");
                 pinValue = PinState.LOW;
             }
             else
             {
                 arduino.digitalWrite(LED_PIN, PinState.HIGH);
+                System.Diagnostics.Debug.WriteLine("ON");
                 pinValue = PinState.HIGH;
             }
         }
-
-        private void OnConnectionEstablished()
-        {
-            timer = new DispatcherTimer();
-            timer.Interval = TimeSpan.FromMilliseconds(1000);
-            timer.Tick += Timer_Tick;
-            arduino.pinMode(LED_PIN, PinMode.OUTPUT);
-            timer.Start();
-        }
-
-
     }
 }
 ```
-
 
 
 
