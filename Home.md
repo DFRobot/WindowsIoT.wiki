@@ -170,17 +170,12 @@ namespace blink
         {
             Debug.WriteLine("Setup");
 
-            arduino.pinMode("A0", PinMode.ANALOG);
             arduino.pinMode(LED_PIN, PinMode.OUTPUT);
 
             loopTimer = new DispatcherTimer();
             loopTimer.Interval = TimeSpan.FromMilliseconds(1000);
             loopTimer.Tick += blink;
             loopTimer.Start();
-
-            int temp = 34;
-
-            arduino.analogWrite(3, (ushort)temp);
         }
 
         private void blink(object sender, object e)
