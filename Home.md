@@ -126,37 +126,20 @@ The windows 10 IOT is successfully booted. Some basic device information is here
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image38.png)  
 
 ```
-using System;
-using System.Collections.Generic;
-using System.IO;
-using System.Linq;
-using System.Runtime.InteropServices.WindowsRuntime;
-using Windows.Foundation;
-using Windows.Foundation.Collections;
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
-using Windows.UI.Xaml.Controls.Primitives;
-using Windows.UI.Xaml.Data;
-using Windows.UI.Xaml.Input;
-using Windows.UI.Xaml.Media;
-using Windows.UI.Xaml.Navigation;
-
-using Microsoft.Maker.Firmata;
 using Microsoft.Maker.RemoteWiring;
 using Microsoft.Maker.Serial;
-
-// The Blank Page item template is documented at http://go.microsoft.com/fwlink/?LinkId=402352&clcid=0x409
+using System;
+using System.Diagnostics;
 
 namespace blink
 {
-    /// <summary>
-    /// An empty page that can be used on its own or navigated to within a Frame.
-    /// </summary>
     public sealed partial class MainPage : Page
     {
         UsbSerial usb;
         RemoteDevice arduino;
-        private DispatcherTimer loopTimer;//, setupTimer;
+        private DispatcherTimer loopTimer;
         private const int LED_PIN = 13;
         private PinState pinValue;
 
@@ -164,9 +147,8 @@ namespace blink
         {
             this.InitializeComponent();
 
-           // usb = new UsbSerial("VID_2341", "PID_8036");   //I've written in my device D directly Leonardo
+            usb = new UsbSerial("VID_2341", "PID_8036");   //I've written in my device D directly Leonardo
 
-            usb = new UsbSerial("VID_2341", "PID_0043");   //I've written in my device D directly UNO
             arduino = new RemoteDevice(usb);
             arduino.DeviceReady += onDeviceReady;
 
@@ -176,7 +158,7 @@ namespace blink
 
         private void onDeviceReady()
         {
-            System.Diagnostics.Debug.WriteLine("Device Ready");
+            Debug.WriteLine("Device Ready");
 
             var action = Dispatcher.RunAsync(Windows.UI.Core.CoreDispatcherPriority.Normal, new Windows.UI.Core.DispatchedHandler(() =>
             {
@@ -186,31 +168,33 @@ namespace blink
 
         private void setup()
         {
-            System.Diagnostics.Debug.WriteLine("Setup");
+            Debug.WriteLine("Setup");
 
             arduino.pinMode("A0", PinMode.ANALOG);
             arduino.pinMode(LED_PIN, PinMode.OUTPUT);
 
             loopTimer = new DispatcherTimer();
             loopTimer.Interval = TimeSpan.FromMilliseconds(1000);
-            loopTimer.Tick += loop;
+            loopTimer.Tick += blink;
             loopTimer.Start();
+
+            int temp = 34;
+
+            arduino.analogWrite(3, (ushort)temp);
         }
 
-        private void loop(object sender, object e)
+        private void blink(object sender, object e)
         {
-            int theValue = arduino.analogRead("A0");
-            System.Diagnostics.Debug.WriteLine(theValue);
             if (pinValue == PinState.HIGH)
             {
                 arduino.digitalWrite(LED_PIN, PinState.LOW);
-                System.Diagnostics.Debug.WriteLine("OFF");
+                Debug.WriteLine("OFF");
                 pinValue = PinState.LOW;
             }
             else
             {
                 arduino.digitalWrite(LED_PIN, PinState.HIGH);
-                System.Diagnostics.Debug.WriteLine("ON");
+                Debug.WriteLine("ON");
                 pinValue = PinState.HIGH;
             }
         }
