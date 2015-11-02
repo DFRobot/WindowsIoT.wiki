@@ -1,6 +1,6 @@
-##Window IOT Beginner Kit
+## Window IOT Beginner Kit
 
-###Hardware List:
+### Hardware List:
 
 * Raspberry Pi Module B
 * Arduino Expansion Shield for Raspberry Pi B+
@@ -11,11 +11,11 @@
 * USB Keyboard
 * USB Mouse
 
-###Hardware Connection:  
+### Hardware Connection:  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image1.png)
 
 
-###Tutorial:
+### Tutorial:
 1.Make sure you are running Windows 10 (version 10.0.10240) or better. Typing “winver” to check the Version.  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image2.png)
 
@@ -34,7 +34,7 @@
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image8.png)
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image9.png)
 
-###Set up the Raspberry Pi
+### Set up the Raspberry Pi
 
 1.[Download a Windows 10 IoT Core image here:](http://ms-iot.github.io/content/en-US/Downloads.htm)  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image10.png)
@@ -56,7 +56,7 @@
 The windows 10 IOT is successfully booted. Some basic device information is here and you can use your mouse to control it.  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image15.png)
 
-###Set up the Arduino:
+### Set up the Arduino:
 1.Connect the Raspberry Pi Shield to the PC.
 
 2.Open Arduino. And select the “StandardFirmata”  
@@ -74,7 +74,7 @@ The windows 10 IOT is successfully booted. Some basic device information is here
 6.Upload Down  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image20.png)
 
-###Blink your board:
+### Blink your board:
 1.Open Visual Studio 2015 and create a new APP:  
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image21.png)
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Window%2010%20IOT%20Beginner%20Kit/image22.png)
@@ -173,7 +173,7 @@ namespace blink
             //SerialConfig.8N1 is the default config for Arduino devices over USB
             usb.begin(57600, SerialConfig.SERIAL_8N1);
         }
-   
+
         private void onDeviceReady()
         {
             System.Diagnostics.Debug.WriteLine("Device Ready");
@@ -217,12 +217,3 @@ namespace blink
     }
 }
 ```
-
-
-
-
-
-
-
-
-
