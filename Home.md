@@ -56,7 +56,7 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
 1.	Main Code is in “MainPage.xaml.cs”.
 
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image11.jpeg)
-  ```
+  ```C#
   using Windows.UI.Xaml;
   using Windows.UI.Xaml.Controls;
   using Microsoft.Maker.RemoteWiring;
