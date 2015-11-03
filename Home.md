@@ -143,4 +143,4 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
   ```
 1.	 The onboard LED start to blink. Congratulations!!
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image11.jpeg)
+  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image12.jpeg)
