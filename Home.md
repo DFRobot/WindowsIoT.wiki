@@ -39,14 +39,10 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
 ### Blink Demo:
 1.	[Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowIOTTempelate)
 1.	Open DFrobotWindowIOTTempelate Project in the DFrobotWindowIOTTempelate folder.
-
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image7.jpeg)
 1.	Change the Target to ARM:
-
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image8.jpeg)
 1.	Change the target device to Remote Machine:
-
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image9.jpeg)
 1.	Select your raspberry Pi on the network
-
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image10.jpeg)
