@@ -2,10 +2,10 @@
 
 ### Hardware List:
 
-* Raspberry Pi Module B
+* Raspberry Pi 2
 * Arduino Expansion Shield for Raspberry Pi B+
-* Magnet Micro USB Cable
-* CAT 5 Ethernet Cable
+* Micro USB Cable
+* Ethernet Cable
 * HDMI Cable
 * Micro SD Memory Card 16GB Class10
 * USB Keyboard
