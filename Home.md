@@ -16,12 +16,18 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
 ### Hardware Connection:
 
 ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image1.jpeg)
+
 1.  Plug the “Arduino Expansion Shield for Raspberry Pi B+” onto the Raspberry Pi 2
-2.  Connect Ethernet, mouse, keyboard, HDMI.
-3.  Connect Two boards via USB.
-4.  Insert the Micro SD card into Raspberry Pi.
-5.  Connect USB Power Supply.
-6.  After windows 10 IOT is successfully booted. Some basic device information is there and you can use your mouse to control it.
+
+1.  Connect Ethernet, mouse, keyboard, HDMI.
+
+1.  Connect Two boards via USB.
+
+1.  Insert the Micro SD card into Raspberry Pi.
+
+1.  Connect USB Power Supply.
+
+1.  After windows 10 IOT is successfully booted. Some basic device information is there and you can use your mouse to control it.
 
 ### Set up your PC
 
