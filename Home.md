@@ -20,4 +20,5 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
 1. Plug the “Arduino Expansion Shield for Raspberry Pi B+” onto the Raspberry Pi 2
 2. Connect Ethernet, mouse, keyboard, HDMI.
 3. Connect Two boards via USB.
+6. test
 
