@@ -46,7 +46,7 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image6.jpeg)
 
 ### Blink Demo:
-1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowIOTTempelate)
+1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowsIoTTempelate)
 1.  Open DFrobotWindowIOTTempelate Project in the DFrobotWindowIOTTempelate folder.
 
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image7.jpeg)
