@@ -82,7 +82,7 @@ Main Code is in “MainPage.xaml.cs”. You will modify it in the following tuto
   using System;
   using System.Diagnostics;
 
-  namespace DFrobotWindowIOTTempelate
+  namespace DFrobotWindowIoTTempelate
   {
       public sealed partial class MainPage : Page
       {
