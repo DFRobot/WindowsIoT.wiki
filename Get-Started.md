@@ -1,21 +1,23 @@
-## Windows 10 IOT Get Started
+## Get Started with DFRobot Windows 10 IoT Starter Kit
 
 In this tutorial, you can get stared with the windows 10 IoT through the Basic Demo, blinking the onboard LED.
 
 ### Hardware List:
 
-*  Raspberry Pi 2
-*  Arduino Expansion Shield for Raspberry Pi B+
-*  Magnet Micro USB Cable
-*  CAT 5 Ethernet Cable
-*  HDMI Cable
-*  Micro SD Memory Card 16GB Class10
+* Included in DFRobot Windows 10 IoT Starter Kit
+  *  Raspberry Pi 2
+  *  Arduino Expansion Shield for Raspberry Pi B+
+  *  Micro USB Cable
+  *  Power Adapter 5V@2A
+  *  Ethernet Cable
+  *  Micro SD Memory Card 16GB Class10 with windows 10 IoT included
 *  USB Keyboard
 *  USB Mouse
+*  HDMI Cable
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image1.jpeg)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image1.jpeg)
 
 1.  Plug the “Arduino Expansion Shield for Raspberry Pi B+” onto the Raspberry Pi 2
 
@@ -34,40 +36,44 @@ In this tutorial, you can get stared with the windows 10 IoT through the Basic D
 1.  Make sure you are running Windows 10 (version 10.0.10240) or better.
 1.  [Download Visual Studio 2015 Here](https://www.visualstudio.com/downloads/download-visual-studio-vs)
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image2.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image2.jpeg)
 1.  Install It, remember to select the “Universal Windows App Development Tools”:
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image3.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image3.jpeg)
 1.  Enable developer mode on your windows 10
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image4.jpeg)
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image5.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image4.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image5.jpeg)
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image6.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image6.jpeg)
 
 ### Blink Demo:
 1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowIOTTempelate)
 1.  Open DFrobotWindowIOTTempelate Project in the DFrobotWindowIOTTempelate folder.
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image7.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image7.jpeg)
 1.  Change the Target to ARM:
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image8.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image8.jpeg)
 1.  Change the target device to Remote Machine:
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image9.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image9.jpeg)
 1.  Select your raspberry Pi on the network
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image10.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image10.jpeg)
 1.  Click the starting debug (or F5) button to compile and upload the Application
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image13.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image13.jpeg)
 1.  The onboard LED start to blink. Congratulations!!
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image12.jpeg)
-1.  Main Code is in “MainPage.xaml.cs”. You will modify it in the following tutorial.
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image12.jpeg)
 
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image11.jpeg)
+### Sample Code:
+
+Main Code is in “MainPage.xaml.cs”. You will modify it in the following tutorial.
+
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
+
   ```C#
   using Windows.UI.Xaml;
   using Windows.UI.Xaml.Controls;
