@@ -1,6 +1,6 @@
-## Window 10 IOT Get Started
+## Windows 10 IOT Get Started
 
-In this tutorial, you can get stared with the window 10 IOT through the Basic Demo, blinking the onboard LED.
+In this tutorial, you can get stared with the windows 10 IoT through the Basic Demo, blinking the onboard LED.
 
 ### Hardware List:
 
@@ -46,7 +46,7 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image6.jpeg)
 
 ### Blink Demo:
-1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowsIoTTempelate)
+1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowIOTTempelate)
 1.  Open DFrobotWindowIOTTempelate Project in the DFrobotWindowIOTTempelate folder.
 
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image7.jpeg)
@@ -59,7 +59,13 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
 1.  Select your raspberry Pi on the network
 
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image10.jpeg)
-1.	Main Code is in “MainPage.xaml.cs”.
+1.  Click the starting debug (or F5) button to compile and upload the Application
+
+  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image13.jpeg)
+1.  The onboard LED start to blink. Congratulations!!
+
+  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image12.jpeg)
+1.  Main Code is in “MainPage.xaml.cs”. You will modify it in the following tutorial.
 
   ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image11.jpeg)
   ```C#
@@ -147,6 +153,3 @@ In this tutorial, you can get stared with the window 10 IOT through the Basic De
       }
   }
   ```
-1.	 The onboard LED start to blink. Congratulations!!
-
-  ![](https://github.com/DFRobot/Win10IOT/raw/master/Resource/Image/Get-Started/image12.jpeg)
