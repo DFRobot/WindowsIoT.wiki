@@ -14,6 +14,7 @@ In this tutorial, you can get stared with the windows 10 IoT through the Basic D
 *  USB Keyboard
 *  USB Mouse
 *  HDMI Cable
+*  Micro USB Cable for Power Supply
 
 ### Hardware Connection:
 
