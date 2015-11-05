@@ -1,18 +1,16 @@
-## LM35 Analog Linear Temperature Sensor
+## Rotation Sensor
 
-The DFRobot LM35 Linear Temperature Sensor is based on the semiconductor LM35 temperature sensor. The DFRobot LM35 Linear Temperature Sensor can be used to detect ambient air temperature. The LM35 chip is produced by National Semiconductor Corporation and offers a functional range between 0 degree Celsius to 100 degree Celsius with a sensitivity of 10mV per degree Celsius. The output voltage is proportional to the temperature.
+This Rotation Sensor can be rotated up to 300-degree. It is based on the potentiometer.It can be very easy to achieve position-dependent interaction with the rotating effect or produce MIDI instrument. So with this sensor you can learn how rotary potentiometer works and what analog signal is. You can have much fun with this basic input device.
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/LM35-Analog-Linear-Temperature-Sensor/RaspberryLM35TemperatureSensor.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Analog-Rotation-Sensor/RaspberryAnalogRotationSensor.png)
 
 ### Sample Code:
 
 #### Description:
 
-Display the temperature on "Output" monitor.
-
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/LM35-Analog-Linear-Temperature-Sensor/Output.png)
+Rotating the sensor will input different voltage, and change brightness of the onboard LED.
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
@@ -33,8 +31,9 @@ Display the temperature on "Output" monitor.
       {
           UsbSerial usb;                          //Handle the USB connction
           RemoteDevice arduino;                   //Handle the arduino
-          private DispatcherTimer readTemperatureTimer;     //Timer for the LED to blink every one second
-          private const string LM35_PIN = "A5";         //Pin number of the LM35 Sensor
+          private DispatcherTimer readRotaionTimer;     //Timer for the LED to blink every one second
+          private const string ROTATION_PIN = "A5";         //Pin number of the LM35 Sensor
+          private const int LED_PIN = 13;
 
           public MainPage()
           {
@@ -66,26 +65,30 @@ Display the temperature on "Output" monitor.
 
           private void setup()
           {
-              //Set the pin mode of the led.
-              arduino.pinMode(LM35_PIN, PinMode.ANALOG);
+              //Set the rotation pin mode to analog.
+              arduino.pinMode(ROTATION_PIN, PinMode.ANALOG);
 
-              //Set the timer to schedule every 500 ms.
-              readTemperatureTimer = new DispatcherTimer();
-              readTemperatureTimer.Interval = TimeSpan.FromMilliseconds(500);
-              readTemperatureTimer.Tick += readTemperature;
-              readTemperatureTimer.Start();
+              //Set the led pin mode to PWM that can control the brightness of the onboard LED.
+              arduino.pinMode(LED_PIN, PinMode.PWM);
+
+              //Set the timer to schedule every 30 ms.
+              readRotaionTimer = new DispatcherTimer();
+              readRotaionTimer.Interval = TimeSpan.FromMilliseconds(30);
+              readRotaionTimer.Tick += readTemperature;
+              readRotaionTimer.Start();
           }
 
           private void readTemperature(object sender, object e)
           {
               //Read analog value from 0 to 1023, which maps from 0 to 5V
-              int temperatureValue = arduino.analogRead(LM35_PIN);
+              int rotationValue = arduino.analogRead(ROTATION_PIN);
 
-              //Convert analog value to temperature.
-              double temperature = (500.0 * temperatureValue) / 1024.0;
+              //analogRead value is from 0 to 1023, while analogWrite is from 0~255.
+              //So divide it by 4.
+              rotationValue = rotationValue / 4;
 
-              //Print temperature to Output.
-              Debug.WriteLine(temperature);
+              //analogWrite the brightness of the led.
+              arduino.analogWrite(LED_PIN, (ushort)rotationValue);
           }
       }
   }
