@@ -5,9 +5,9 @@
 
 ## Modules Demo
 * [Digital Push Button](https://github.com/DFRobot/WindowsIoT/wiki/Digital-Push-Button)
-* [Digital LED Light Module](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
-* [LM35 Analog Linear Temperature Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
-* [Analog Rotation Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
+* [Digital LED Light Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-LED-Light-Module)
+* [LM35 Analog Linear Temperature Sensor](https://github.com/DFRobot/WindowsIoT/wiki/LM35-Analog-Linear-Temperature-Sensor)
+* [Analog Rotation Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Analog-Rotation-Sensor)
 * [Analog Ambient Light Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
 * [Relay Module](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
 * [Digital Buzzer Module](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
