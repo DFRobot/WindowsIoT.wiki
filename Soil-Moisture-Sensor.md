@@ -1,7 +1,6 @@
-## Ambient Light Sensor
+## Soil moisture Module
 
-Here comes DFRobot's new Analog Ambient Light Sensor. Brand new design and much more convenient to use.This module help you to detect the light density and reflect the analog voltage signal back to MCU controller. 
-We also use the enviromental PT550 light sensor and it is more sensitive to light than normal one. Place check following improvement we made. We always devote to bring better user experience.
+The new soil moisture sensor uses Immersion Gold which protects the nickel from oxidation. Electroless nickel immersion gold (ENIG)  has several advantages over more conventional (and cheaper) surface platings such as HASL (solder), including excellent surface planarity (particularly helpful for PCB's with large BGA packages), good oxidation resistance, and usability for untreated contact surfaces such as membrane switches and contact points.
 
 ### Hardware Connection:
 
@@ -11,7 +10,7 @@ We also use the enviromental PT550 light sensor and it is more sensitive to ligh
 
 #### Description:
 
-Display the Ambient Light Sensor on “Output” monitor.
+Display the value from the Soil Moisture Sensor on “Output” monitor.
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
@@ -25,6 +24,7 @@ Display the Ambient Light Sensor on “Output” monitor.
   */
 
   using Windows.UI.Xaml;
+using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
 using Microsoft.Maker.Serial;
@@ -38,7 +38,8 @@ namespace DFrobotWindowIOTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        ushort Ambient_light = 0;
+        //PinState Last_Key_Value = 0;
+        ushort Moisture = 0;
 
         public MainPage()
         {
@@ -70,21 +71,21 @@ namespace DFrobotWindowIOTTempelate
         private void setup()
         {
             arduino.pinMode("A5", PinMode.INPUT);
-
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(20);
-            blinkTimer.Ticki+= blink;
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(10);
+            blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
         private void blink(object sender, object e)
         {
-            Ambient_light = arduino.analogRead("A5");
-
-            Debug.WriteLine(Ambient_light);
+            Moisture = arduino.analogRead("A5");
+            
+            Debug.WriteLine(Moisture);
         }
     }
 }
+
 
   ```
