@@ -5,7 +5,8 @@ We also use the enviromental PT550 light sensor and it is more sensitive to ligh
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/RaspberryAmbientLightSensor.png
+)
 
 ### Sample Code:
 
