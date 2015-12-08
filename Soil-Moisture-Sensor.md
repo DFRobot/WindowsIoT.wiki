@@ -4,7 +4,8 @@ The new soil moisture sensor uses Immersion Gold which protects the nickel from 
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/RaspberrySoilmoistureModule.png
+)
 
 ### Sample Code:
 
