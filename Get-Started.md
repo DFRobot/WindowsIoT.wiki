@@ -1,17 +1,16 @@
-## Ambient Light Sensor
+## Digital Push Button
 
-Here comes DFRobot's new Analog Ambient Light Sensor. Brand new design and much more convenient to use.This module help you to detect the light density and reflect the analog voltage signal back to MCU controller. 
-We also use the enviromental PT550 light sensor and it is more sensitive to light than normal one. Place check following improvement we made. We always devote to bring better user experience.
+This is a big button which gives the first touch of the physical world.
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryAmbientLightSensor.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
 
 ### Sample Code:
 
 #### Description:
 
-Display the Ambient Light Sensor on “Output” monitor.
+Push the button and the onboard LED will be turn on.
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
@@ -25,66 +24,78 @@ Display the Ambient Light Sensor on “Output” monitor.
   */
 
   using Windows.UI.Xaml;
-using Windows.UI.Xaml.Controls;
-using Microsoft.Maker.RemoteWiring;
-using Microsoft.Maker.Serial;
-using System;
-using System.Diagnostics;
+  using Windows.UI.Xaml.Controls;
+  using Microsoft.Maker.RemoteWiring;
+  using Microsoft.Maker.Serial;
+  using System;
+  using System.Diagnostics;
 
-namespace DFrobotWindowIOTTempelate
-{
-    public sealed partial class MainPage : Page
-    {
-        UsbSerial usb;                          //Handle the USB connction
-        RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        ushort Ambient_light = 0;
+  namespace DFrobotWindowIoTTempelate
+  {
+      public sealed partial class MainPage : Page
+      {
+          UsbSerial usb;                          //Handle the USB connction
+          RemoteDevice arduino;                   //Handle the arduino
+          private DispatcherTimer readButtonTimer;     //Timer for the LED to blink every one second
+          private const int LED_PIN = 13;         //Pin number of the on board LED
+          private const int BUTTON_PIN = 2;       //Pin number of the push button
 
-        public MainPage()
-        {
-            this.InitializeComponent();
+          public MainPage()
+          {
+              this.InitializeComponent();
 
-            //USB VID and PID of the "Arduino Expansion Shield for Raspberry Pi B+"
-            usb = new UsbSerial("VID_2341", "PID_8036");
-            //Arduino RemoteDevice Constractor via USB.
-            arduino = new RemoteDevice(usb);
-            //Add DeviceReady callback when connecting successfully
-            arduino.DeviceReady += onDeviceReady;
+              //USB VID and PID of the "Arduino Expansion Shield for Raspberry Pi B+"
+              usb = new UsbSerial("VID_2341", "PID_8036");
 
-            //Baudrate on 57600 and SerialConfig.8N1 is the default config for Arduino devices over USB
-            usb.begin(57600, SerialConfig.SERIAL_8N1);
-        }
+              //Arduino RemoteDevice Constractor via USB.
+              arduino = new RemoteDevice(usb);
+              //Add DeviceReady callback when connecting successfully
+              arduino.DeviceReady += onDeviceReady;
 
-        private void onDeviceReady()
-        {
-            //After device is ready this function will be evoked.
+              //Baudrate on 57600 and SerialConfig.8N1 is the default config for Arduino devices over USB
+              usb.begin(57600, SerialConfig.SERIAL_8N1);
+          }
 
-            //Debug message "Device Ready" will be shown in the "Output" dialog.
-            Debug.WriteLine("Device Ready");
-            var action = Dispatcher.RunAsync(Windows.UI.Core.CoreDispatcherPriority.Normal, new Windows.UI.Core.DispatchedHandler(() =>
-            {
-                setup();
-            }));
-        }
+          private void onDeviceReady()
+          {
+              //After device is ready this function will be evoked.
 
-        private void setup()
-        {
-            arduino.pinMode("A5", PinMode.INPUT);
+              //Debug message "Device Ready" will be shown in the "Output" dialog.
+              Debug.WriteLine("Device Ready");
+              var action = Dispatcher.RunAsync(Windows.UI.Core.CoreDispatcherPriority.Normal, new Windows.UI.Core.DispatchedHandler(() =>
+              {
+                  setup();
+              }));
+          }
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(20);
-            blinkTimer.Ticki+= blink;
-            blinkTimer.Start();
-        }
+          private void setup()
+          {
+              //Set the led pin mode as OUTPUT.
+              arduino.pinMode(LED_PIN, PinMode.OUTPUT);
 
-        private void blink(object sender, object e)
-        {
-            Ambient_light = arduino.analogRead("A5");
+              //Set button pin mode as INPUT.
+              arduino.pinMode(BUTTON_PIN, PinMode.INPUT);
 
-            Debug.WriteLine(Ambient_light);
-        }
-    }
-}
+              //Set the timer to schedule every 20 ms.
+              readButtonTimer = new DispatcherTimer();
+              readButtonTimer.Interval = TimeSpan.FromMilliseconds(20);
+              readButtonTimer.Tick += readButton;
+              readButtonTimer.Start();
+          }
 
+          private void readButton(object sender, object e)
+          {
+              if (arduino.digitalRead(BUTTON_PIN) == PinState.HIGH)  //Button is pressed.
+              {
+                  //Turn on the LED.
+                  arduino.digitalWrite(LED_PIN, PinState.HIGH);
+              }
+              else    //Button is released.
+              {
+                  //Turn off the LED.
+                  arduino.digitalWrite(LED_PIN, PinState.LOW);
+              }
+          }
+      }
+  }
   ```
