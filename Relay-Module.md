@@ -4,7 +4,8 @@ The DFRobot Single Relay blocks the number of electronic modules. It can be used
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Relay Module/RaspberryRelayModule.png
+)
 
 ### Sample Code:
 
