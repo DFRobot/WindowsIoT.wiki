@@ -13,7 +13,7 @@ The new soil moisture sensor uses Immersion Gold which protects the nickel from 
 
 Display the value from the Soil Moisture Sensor on “Output” monitor.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/RaspberrySoilmoistureModule.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/1.png
 )
 
 1.If you put it in the dry soil, the value will be small.
