@@ -1,81 +1,28 @@
-## Get Started with DFRobot Windows 10 IoT Starter Kit
+## Digital Push Button
 
-In this tutorial, you can get stared with the windows 10 IoT through the Basic Demo, blinking the onboard LED.
-
-### Hardware List:
-
-* Included in DFRobot Windows 10 IoT Starter Kit
-  *  Raspberry Pi 2
-  *  Arduino Expansion Shield for Raspberry Pi B+
-  *  Micro USB Cable
-  *  Power Adapter 5V@2A
-  *  Ethernet Cable
-  *  Micro SD Memory Card 16GB Class10 with windows 10 IoT included
-*  USB Keyboard
-*  USB Mouse
-*  HDMI Cable
-*  Micro USB Cable for Power Supply
+This is a big button which gives the first touch of the physical world.
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image1.jpeg)
-
-1.  Plug the “Arduino Expansion Shield for Raspberry Pi B+” onto the Raspberry Pi 2
-
-1.  Connect Ethernet, mouse, keyboard, HDMI.
-
-1.  Connect Two boards via USB.
-
-1.  Insert the Micro SD card into Raspberry Pi.
-
-1.  Connect USB Power Supply.
-
-1.  After windows 10 IOT is successfully booted. Some basic device information is there and you can use your mouse to control it.
-
-### Set up your PC
-
-1.  Make sure you are running Windows 10 (version 10.0.10240) or better.
-1.  [Download Visual Studio 2015 Here](https://www.visualstudio.com/downloads/download-visual-studio-vs)
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image2.jpeg)
-1.  Install It, remember to select the “Universal Windows App Development Tools”:
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image3.jpeg)
-1.  Enable developer mode on your windows 10
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image4.jpeg)
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image5.jpeg)
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image6.jpeg)
-
-### Blink Demo:
-1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowIOTTempelate)
-1.  Open DFrobotWindowIOTTempelate Project in the DFrobotWindowIOTTempelate folder.
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image7.jpeg)
-1.  Change the Target to ARM:
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image8.jpeg)
-1.  Change the target device to Remote Machine:
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image9.jpeg)
-1.  Select your raspberry Pi on the network
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image10.jpeg)
-1.  Click the starting debug (or F5) button to compile and upload the Application
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image13.jpeg)
-1.  The onboard LED start to blink. Congratulations!!
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image12.jpeg)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
 
 ### Sample Code:
 
-Main Code is in “MainPage.xaml.cs”. You will modify it in the following tutorial.
+#### Description:
 
+Push the button and the onboard LED will be turn on.
+
+#### Steps:
+1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
+1.  Modify the Code in “MainPage.xaml.cs”.
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
+  /*
+    # Description:
+    # When you push the digital button, the Led 13 on the board will turn on. Otherwise,the led turns off.
+  */
+
   using Windows.UI.Xaml;
   using Windows.UI.Xaml.Controls;
   using Microsoft.Maker.RemoteWiring;
@@ -89,9 +36,9 @@ Main Code is in “MainPage.xaml.cs”. You will modify it in the following tuto
       {
           UsbSerial usb;                          //Handle the USB connction
           RemoteDevice arduino;                   //Handle the arduino
-          private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+          private DispatcherTimer readButtonTimer;     //Timer for the LED to blink every one second
           private const int LED_PIN = 13;         //Pin number of the on board LED
-          private PinState ledState;              //Pin state of the LED
+          private const int BUTTON_PIN = 2;       //Pin number of the push button
 
           public MainPage()
           {
@@ -123,38 +70,30 @@ Main Code is in “MainPage.xaml.cs”. You will modify it in the following tuto
 
           private void setup()
           {
-              //Set the initial state of the led.
-              ledState = PinState.LOW;
-
-              //Set the pin mode of the led.
+              //Set the led pin mode as OUTPUT.
               arduino.pinMode(LED_PIN, PinMode.OUTPUT);
 
-              //Set the timer to schedule blink() every one second.
-              blinkTimer = new DispatcherTimer();
-              blinkTimer.Interval = TimeSpan.FromMilliseconds(1000);
-              blinkTimer.Tick += blink;
-              blinkTimer.Start();
+              //Set button pin mode as INPUT.
+              arduino.pinMode(BUTTON_PIN, PinMode.INPUT);
+
+              //Set the timer to schedule every 20 ms.
+              readButtonTimer = new DispatcherTimer();
+              readButtonTimer.Interval = TimeSpan.FromMilliseconds(20);
+              readButtonTimer.Tick += readButton;
+              readButtonTimer.Start();
           }
 
-          private void blink(object sender, object e)
+          private void readButton(object sender, object e)
           {
-              if (ledState == PinState.HIGH)  //LED state is HIGH.
-              {
-                  //Turn off the LED.
-                  arduino.digitalWrite(LED_PIN, PinState.LOW);
-                  //Show the message in the Output dialog.
-                  Debug.WriteLine("OFF");
-                  //Set local LED state to Low.
-                  ledState = PinState.LOW;
-              }
-              else    //LED state is LOW.
+              if (arduino.digitalRead(BUTTON_PIN) == PinState.HIGH)  //Button is pressed.
               {
                   //Turn on the LED.
                   arduino.digitalWrite(LED_PIN, PinState.HIGH);
-                  //Show the message in the Output dialog.
-                  Debug.WriteLine("ON");
-                  //Set local LED state to Low.
-                  ledState = PinState.HIGH;
+              }
+              else    //Button is released.
+              {
+                  //Turn off the LED.
+                  arduino.digitalWrite(LED_PIN, PinState.LOW);
               }
           }
       }
