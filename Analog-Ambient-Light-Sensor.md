@@ -15,6 +15,9 @@ We also use the enviromental PT550 light sensor and it is more sensitive to ligh
 Display the Ambient Light Sensor on “Output” monitor.
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/1.png
 )
+The value will be large in the daytime and small at night. 
+[](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/21.png
+)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
