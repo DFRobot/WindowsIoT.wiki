@@ -8,7 +8,7 @@
 * [Digital LED Light Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-LED-Light-Module)
 * [LM35 Analog Linear Temperature Sensor](https://github.com/DFRobot/WindowsIoT/wiki/LM35-Analog-Linear-Temperature-Sensor)
 * [Analog Rotation Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Analog-Rotation-Sensor)
-* [Analog Ambient Light Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
+* [Analog Ambient Light Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Analog-Ambient-Light-Sensor)
 * [Relay Module](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
 * [Digital Buzzer Module](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
 * [Soil Moisture Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
