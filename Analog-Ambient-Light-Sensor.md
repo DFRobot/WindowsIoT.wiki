@@ -18,7 +18,8 @@ Display the Ambient Light Sensor on “Output” monitor.
 The value will be large in the daytime and small at night. 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/21.png
-)![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/22.png
+)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/22.png
 )
 
 #### Steps:
