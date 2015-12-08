@@ -1,7 +1,6 @@
-## Ambient Light Sensor
+## Buzzer Module
 
-Here comes DFRobot's new Analog Ambient Light Sensor. Brand new design and much more convenient to use.This module help you to detect the light density and reflect the analog voltage signal back to MCU controller. 
-We also use the enviromental PT550 light sensor and it is more sensitive to light than normal one. Place check following improvement we made. We always devote to bring better user experience.
+Here is the simplest sound making module that you can use High/Low to drive it. Just change the frequency it buzz, you can hear different sound. It is widely used on your daily appliance, like PC, fridgerator, phones and so on. And you also can create many interesting interactive project with this small but useful module.
 
 ### Hardware Connection:
 
@@ -11,7 +10,7 @@ We also use the enviromental PT550 light sensor and it is more sensitive to ligh
 
 #### Description:
 
-Display the Ambient Light Sensor on “Output” monitor.
+You will hear the sound about "di di di ………"
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
@@ -24,7 +23,7 @@ Display the Ambient Light Sensor on “Output” monitor.
     # When you push the digital button, the Led 13 on the board will turn on. Otherwise,the led turns off.
   */
 
-  using Windows.UI.Xaml;
+using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
 using Microsoft.Maker.Serial;
@@ -38,7 +37,9 @@ namespace DFrobotWindowIOTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        ushort Ambient_light = 0;
+        
+        private const int Buzzer = 2;
+        bool buzzer_flag = false;
 
         public MainPage()
         {
@@ -69,22 +70,29 @@ namespace DFrobotWindowIOTTempelate
 
         private void setup()
         {
-            arduino.pinMode("A5", PinMode.INPUT);
-
+            arduino.pinMode(Buzzer, PinMode.OUTPUT);
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(20);
-            blinkTimer.Ticki+= blink;
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(200);
+            blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
         private void blink(object sender, object e)
         {
-            Ambient_light = arduino.analogRead("A5");
-
-            Debug.WriteLine(Ambient_light);
+            buzzer_flag = !buzzer_flag;
+            
+            if(buzzer_flag)
+            {
+                arduino.digitalWrite(Buzzer, PinState.HIGH);
+            }
+            else
+            {
+                arduino.digitalWrite(Buzzer, PinState.LOW);
+            }
         }
     }
 }
+
 
   ```
