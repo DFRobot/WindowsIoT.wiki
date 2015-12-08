@@ -1,7 +1,6 @@
-## Ambient Light Sensor
+## Relay Module
 
-Here comes DFRobot's new Analog Ambient Light Sensor. Brand new design and much more convenient to use.This module help you to detect the light density and reflect the analog voltage signal back to MCU controller. 
-We also use the enviromental PT550 light sensor and it is more sensitive to light than normal one. Place check following improvement we made. We always devote to bring better user experience.
+The DFRobot Single Relay blocks the number of electronic modules. It can be used in interactive projects. This relay shield uses Omron G5LA high-quality relay. It can also be used to control the lighting, electrical and other equipment`s. The modular design makes it easy to expand with the MCU board (not included). The Relay output state by a light-emitting diode. It can be controlled through the digital IO port, such as solenoid valves, lamps, motors and other high current or high voltage devices.
 
 ### Hardware Connection:
 
@@ -11,7 +10,7 @@ We also use the enviromental PT550 light sensor and it is more sensitive to ligh
 
 #### Description:
 
-Display the Ambient Light Sensor on “Output” monitor.
+Push the button and the LED will be turn on.
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
@@ -24,7 +23,7 @@ Display the Ambient Light Sensor on “Output” monitor.
     # When you push the digital button, the Led 13 on the board will turn on. Otherwise,the led turns off.
   */
 
-  using Windows.UI.Xaml;
+using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
 using Microsoft.Maker.Serial;
@@ -38,7 +37,8 @@ namespace DFrobotWindowIOTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        ushort Ambient_light = 0;
+        private const int KEY_PIN = 2;
+        private const int Relay = 13;
 
         public MainPage()
         {
@@ -69,22 +69,28 @@ namespace DFrobotWindowIOTTempelate
 
         private void setup()
         {
-            arduino.pinMode("A5", PinMode.INPUT);
-
+            arduino.pinMode(KEY_PIN, PinMode.INPUT);
+            arduino.pinMode(Relay, PinMode.OUTPUT);
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(20);
-            blinkTimer.Ticki+= blink;
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
+            blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
         private void blink(object sender, object e)
         {
-            Ambient_light = arduino.analogRead("A5");
-
-            Debug.WriteLine(Ambient_light);
+            if(arduino.digitalRead(KEY_PIN)==PinState.HIGH)
+            {
+                arduino.digitalWrite(Relay, PinState.HIGH);
+            }
+            else
+            {
+                arduino.digitalWrite(Relay, PinState.LOW);
+            }
         }
     }
 }
+
 
   ```
