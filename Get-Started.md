@@ -49,8 +49,8 @@ In this tutorial, you can get stared with the windows 10 IoT through the Basic D
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image6.jpeg)
 
 ### Blink Demo:
-1.  [Download the “DFrobotWindowIOTTempelate” ](https://github.com/DFRobot/DFrobotWindowIOTTempelate)
-1.  Open DFrobotWindowIOTTempelate Project in the DFrobotWindowIOTTempelate folder.
+1.  [Download the “DFRobotWindowsIoTTempelate” ](https://github.com/DFRobot/DFRobotWindowsIoTTempelate)
+1.  Open DFRobotWindowsIoTTempelate Project in the DFRobotWindowsIoTTempelate folder.
 
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image7.jpeg)
 1.  Change the Target to ARM:
@@ -83,7 +83,7 @@ Main Code is in “MainPage.xaml.cs”. You will modify it in the following tuto
   using System;
   using System.Diagnostics;
 
-  namespace DFrobotWindowIoTTempelate
+  namespace DFRobotWindowsIoTTempelate
   {
       public sealed partial class MainPage : Page
       {
