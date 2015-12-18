@@ -30,7 +30,7 @@ Push the button and the onboard LED will be turn on.
   using System;
   using System.Diagnostics;
 
-  namespace DFrobotWindowIoTTempelate
+  namespace DFRobotWindowsIoTTempelate
   {
       public sealed partial class MainPage : Page
       {

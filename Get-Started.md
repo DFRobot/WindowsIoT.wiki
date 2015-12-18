@@ -30,14 +30,14 @@ using Microsoft.Maker.Serial;
 using System;
 using System.Diagnostics;
 
-namespace DFrobotWindowIOTTempelate
+namespace DFRobotWindowsIoTTempelate
 {
     public sealed partial class MainPage : Page
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        
+
         private const int Buzzer = 2;
         bool buzzer_flag = false;
 
@@ -81,7 +81,7 @@ namespace DFrobotWindowIOTTempelate
         private void blink(object sender, object e)
         {
             buzzer_flag = !buzzer_flag;
-            
+
             if(buzzer_flag)
             {
                 arduino.digitalWrite(Buzzer, PinState.HIGH);

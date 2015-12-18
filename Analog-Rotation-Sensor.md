@@ -25,7 +25,7 @@ Rotating the sensor will input different voltage, and change brightness of the o
   using System;
   using System.Diagnostics;
 
-  namespace DFrobotWindowIoTTempelate
+  namespace DFRobotWindowsIoTTempelate
   {
       public sealed partial class MainPage : Page
       {

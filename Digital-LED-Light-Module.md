@@ -25,7 +25,7 @@ The Digital LED Light Module will blink.
   using System;
   using System.Diagnostics;
 
-  namespace DFrobotWindowIoTTempelate
+  namespace DFRobotWindowsIoTTempelate
   {
       public sealed partial class MainPage : Page
       {

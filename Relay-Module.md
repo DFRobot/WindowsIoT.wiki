@@ -31,7 +31,7 @@ using Microsoft.Maker.Serial;
 using System;
 using System.Diagnostics;
 
-namespace DFrobotWindowIOTTempelate
+namespace DFRobotWindowsIoTTempelate
 {
     public sealed partial class MainPage : Page
     {

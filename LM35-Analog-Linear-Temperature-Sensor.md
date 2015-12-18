@@ -27,7 +27,7 @@ Display the temperature on "Output" monitor.
   using System;
   using System.Diagnostics;
 
-  namespace DFrobotWindowIoTTempelate
+  namespace DFRobotWindowsIoTTempelate
   {
       public sealed partial class MainPage : Page
       {

@@ -1,6 +1,6 @@
 ## Ambient Light Sensor
 
-Here comes DFRobot's new Analog Ambient Light Sensor. Brand new design and much more convenient to use.This module help you to detect the light density and reflect the analog voltage signal back to MCU controller. 
+Here comes DFRobot's new Analog Ambient Light Sensor. Brand new design and much more convenient to use.This module help you to detect the light density and reflect the analog voltage signal back to MCU controller.
 We also use the enviromental PT550 light sensor and it is more sensitive to light than normal one. Place check following improvement we made. We always devote to bring better user experience.
 
 ### Hardware Connection:
@@ -16,7 +16,7 @@ Display the Ambient Light Sensor on “Output” monitor.
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/1.png
 )
 
-The value will be large in the daytime and small at night. 
+The value will be large in the daytime and small at night.
 
 1.When you cover the sensor, the value will be small.
 
@@ -51,7 +51,7 @@ using Microsoft.Maker.Serial;
 using System;
 using System.Diagnostics;
 
-namespace DFrobotWindowIOTTempelate
+namespace DFRobotWindowsIoTTempelate
 {
     public sealed partial class MainPage : Page
     {

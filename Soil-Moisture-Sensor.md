@@ -50,7 +50,7 @@ using Microsoft.Maker.Serial;
 using System;
 using System.Diagnostics;
 
-namespace DFrobotWindowIOTTempelate
+namespace DFRobotWindowsIoTTempelate
 {
     public sealed partial class MainPage : Page
     {
@@ -100,7 +100,7 @@ namespace DFrobotWindowIOTTempelate
         private void blink(object sender, object e)
         {
             Moisture = arduino.analogRead("A5");
-            
+
             Debug.WriteLine(Moisture);
         }
     }
