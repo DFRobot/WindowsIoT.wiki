@@ -39,12 +39,8 @@ The value will be large in the daytime and small at night.
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
-  /*
-    # Description:
-    # When you push the digital button, the Led 13 on the board will turn on. Otherwise,the led turns off.
-  */
 
-  using Windows.UI.Xaml;
+using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
 using Microsoft.Maker.Serial;
@@ -94,7 +90,7 @@ namespace DFRobotWindowsIoTTempelate
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
             blinkTimer.Interval = TimeSpan.FromMilliseconds(20);
-            blinkTimer.Ticki+= blink;
+            blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
