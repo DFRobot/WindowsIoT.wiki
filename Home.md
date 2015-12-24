@@ -14,9 +14,9 @@
 * [Soil Moisture Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
 
 ## Application
-* [Get Application Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
-* [Get App Example Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
-* [Water plant system by IoT](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
+* [Get Application Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
+* [Get App Example Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-App-Example-Started)
+* [Water plant system by IoT](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
 
 
 
