@@ -19,7 +19,7 @@ For example, I create a temperature sensor and call it “sensors_one”. Then I
 
 2.3.2.3. ServiceBusNamespace: choice your service bus which was build, follow this picture, I build two service bus and choice the “DFRexample-ns” for the example code:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.3.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.3..jpg)
 
 2.3.2.3 KeyName and key: choice the DFRexample-ns service bus and click connection information, you will see Access connection information. There are some connections can be choiced, I choice “D1” for the example code and use it connect my device and web app. You need to copy the key on you code so that Web app can be recognized which data channels are connected.
 
