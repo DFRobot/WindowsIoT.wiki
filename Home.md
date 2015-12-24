@@ -16,11 +16,13 @@
 ## Application
 * [Get Application Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
 
-This part will tell you how to build windows 10 IoT system.(Click here to Download the code)
+This part will tell you how to build windows 10 IoT system.
+[Click here to Download the code](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
 
 * [Water plant system by IoT](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
 
-This part will tell you the IoT system is useful like a Water plant sysytem.(Click here to Download the code)
+This part will tell you the IoT system is useful like a Water plant sysytem.
+[Click here to Download the code](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
 
 
 
