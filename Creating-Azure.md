@@ -40,7 +40,7 @@ NO.1.10.Creating Analytics jobs, Alert job, cg4pbi job, Analytics job, LightSens
 
 NO.1.11. Hitting enter to finish the setting for Azure;
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.11..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.11..jpg)
 
 NO.1.12.There is a new file will be created at your PC desktop;
 
@@ -61,7 +61,7 @@ NO.1.15. Next select available subscription and accept your choice;
 
 NO.1.16. Choice your namespace and make sure it can be used, final hit enter to finish this setting;
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.16..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.16..jpg)
 
 NO.1.17.There is a new file to create on your desktop;
 
@@ -69,6 +69,6 @@ NO.1.17.There is a new file to create on your desktop;
 
 NO.1.18. Copy this “web” file from your desktop to this way:” Azure/WebSite/ConnectTheDotsWebSite” and then you can go to next step Configuring your device.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.18..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.18..jpg)
 
 
