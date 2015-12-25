@@ -4,7 +4,7 @@
 
 In order to reproduce one of the ConnectTheDots.io scenarios, you will need the following:
 
-    Microsoft Azure subscription (![free trial subscription](https://azure.microsoft.com/en-us/pricing/free-trial/)! is sufficient)
+    1.Microsoft Azure subscription ([free trial subscription](https://azure.microsoft.com/en-us/pricing/free-trial/) is sufficient)
     Visual Studio 2013 or above – Community Edition is sufficient
     WiX Toolset - if you want to build installer of Gateway for Windows
 
