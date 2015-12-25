@@ -20,11 +20,11 @@ NO.3.3. Next right-click on the project name and select Publish
 
 NO.3.4. Select “Microsoft Azure Web Apps” and hit next.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Publish/NO.3.4..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Publish/NO.3.4..jpg)
 
 NO.3.5. It need you to reenter your credentials and hit new to get new Web Apps.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Publish/NO.3.5..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Publish/NO.3.5..jpg)
 
 NO.3.6. It also need your Microsoft account to sign in.
 
