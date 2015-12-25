@@ -71,5 +71,5 @@ NO.1.18. Copy this “web” file from your desktop to this way:” Azure/WebSit
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.18..jpg)
 
-If you have finish to create Azure and configuring your device, you can go to next step [Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment). 
+*If you have finish to create Azure and configuring your device, you can go to next step [Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment). 
 
