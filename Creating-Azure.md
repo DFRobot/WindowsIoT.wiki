@@ -18,7 +18,7 @@ NO.1.5.The application will ask you for several things: You will get this window
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.5..png)
 
-NO.1.6. Choice available subscriptions (There are many subscriptions to be choiced. The “Free Trial” is that you can use this survive during one month. Now I will choice the “Pay-As-You-Go”);
+NO.1.6. Choice available subscriptions (There are many subscriptions to be choiced. The “Free Trial” is that you can use this survive during one month. Now I choice the “Pay-As-You-Go” because my free trial was out of date.);
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.6..jpg)
 
