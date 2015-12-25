@@ -69,8 +69,7 @@ NO.1.17.There is a new file to create on your desktop;
 
 NO.1.18. Copy this “web” file from your desktop to this way:” Azure/WebSite/ConnectTheDotsWebSite” and then you can go to next step [Configuring your device](https://github.com/DFRobot/WindowsIoT/wiki/Configuring-your-device).
 
-If you have finish to create Azure and configuring your device, you can go to next step [Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment). 
-
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.18..jpg)
 
+If you have finish to create Azure and configuring your device, you can go to next step [Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment). 
 
