@@ -1,14 +1,14 @@
 ##Configuring your device
 
-NO.2.1 You can follow the Official Tutorials from Microsoft Azure; (Click here to view)
+**NO.2.1** **You can follow the Official Tutorials from Microsoft Azure;** (Click here to view)
 
-NO.2.2 You need connect the dots getting started project. For this project, follow the instructions for configuring the following:
+**NO.2.2** **You need connect the dots getting started project. For this project, follow the instructions for configuring the following:**
 
 Arduino with water plant system (Click here to view)
 
 If you are following the getting started project, the next task is the sample website deployment.
 
-NO.2.3. To build your project
+**NO.2.3.** **To build your project**
 
 2.3.1 Click here to download the code and open the project file by Victual Studio 2015.
 
@@ -38,9 +38,9 @@ For example, I create a temperature sensor and call it “sensors_one”. Then I
 
 2.3.3.6 Organization: Show your organization name or logo name;
 
-2.3.2.7 Location: Work place solution name;
+2.3.3.7 Location: Work place solution name;
 
-2.3.4 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
+NO.2.3.4 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
 These number which use red color to mark must be the same between notion 1 and this code. 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
