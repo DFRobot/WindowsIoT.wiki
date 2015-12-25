@@ -1,6 +1,6 @@
 ## Creating Azure
 NO. 1.1. Clone or copy the project to your machine
-NOTE: place the project in a folder as close to the root of your file system as possible. Some paths in the project are very long and you might encounter issues with long path names when restoring NuGet packages. Click here to download the code.
+NOTE: From the Step1,you have copied the protect in your computer, then you need to follow the next step
 
 NO.1.2. Creating basic Azure resources. Open the “ConnectTheDots\Azure\AzurePrep\AzurePrep.sln” solution in Visual Studio;
 
