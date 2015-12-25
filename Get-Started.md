@@ -32,6 +32,7 @@ In this tutorial, you can get stared with the windows 10 IoT through the Basic D
 
 1.  After windows 10 IOT is successfully booted. Some basic device information is there and you can use your mouse to control it.
 
+8. [Instull the win10 IoT system into the MicroSD memory](https://github.com/DFRobot/WindowsIoT/wiki/Set-up-the-Raspberry-Pi)
 ### Set up your PC
 
 1.  Make sure you are running Windows 10 (version 10.0.10240) or better.
