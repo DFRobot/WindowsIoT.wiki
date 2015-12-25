@@ -40,7 +40,7 @@ For example, I create a temperature sensor and call it “sensors_one”. Then I
 
 2.3.10 Location: Work place solution name;
 
-NO.2.3.11 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
+2.3.11 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
 These number which use red color to mark must be the same between notion 1 and this code. 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
