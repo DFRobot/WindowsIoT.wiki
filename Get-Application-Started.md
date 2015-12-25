@@ -11,7 +11,7 @@ In order to reproduce one of the ConnectTheDots.io scenarios, you will need the 
 
 ### Setup Tasks
 
-You can view the official tutorial from [this link](https://github.com/Azure/connectthedots/blob/master/GettingStarted.md).We alse have simple tutorial to show your a whole IoT system, follow the next steps.
+You can view the official tutorial from [this link](https://github.com/Azure/connectthedots/blob/master/GettingStarted.md).We also have simple tutorial to show your a whole IoT system, follow the next steps.
 
 Setting up your IoT solution involves several distinct steps, each of which is fully described in this project:
 
