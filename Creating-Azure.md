@@ -26,7 +26,7 @@ NO.1.7.Then accept the ctdauth;
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.7..png)
 
-NO.1.8. Next set name for Service Bus and choice location where it is close your work locations.( For example, I work at Shanghai, so I choice NO. 13 Japan West);
+NO.1.8. Next set name for Service Bus and choice location where it is close to your work locations.( For example, I work at Shanghai, so I choice NO. 13 Japan West);
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.8..jpg)
 
