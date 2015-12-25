@@ -20,7 +20,7 @@ NO.1.5.The application will ask you for several things: You will get this window
 
 NO.1.6. Choice available subscriptions (There are many subscriptions to be choiced. The “Free Trial” is that you can use this survive during one month. Now I will choice the “Pay-As-You-Go”);
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.6..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.6..jpg)
 
 NO.1.7.Then accept the ctdauth;
 
