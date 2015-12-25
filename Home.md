@@ -19,7 +19,7 @@
 ###   Advanced Kit
 
 ## Application
-* [Get Application Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
+[**Get Application Started**](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
 
 This part will tell you how to build windows 10 IoT system.
 
@@ -27,7 +27,7 @@ This part will tell you how to build windows 10 IoT system.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
 
-* [Water plant system by IoT](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
+[**Water plant system by IoT**](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
 
 This part will tell you the IoT system is useful like a Water plant sysytem.
 
