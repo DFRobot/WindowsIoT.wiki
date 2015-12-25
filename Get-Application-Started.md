@@ -23,4 +23,10 @@ Setting up your IoT solution involves several distinct steps, each of which is f
 
 4.  [Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment)
 
+### Run the scenario
 
+Once you have setup the services, published the site, provisioned and connected your devices, you will see data coming up on your website at the URL you chose when deploying the site.
+
+You should see average temperature measurements showing up in the web browser every 20 seconds.
+
+(https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
