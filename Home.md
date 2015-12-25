@@ -5,7 +5,7 @@
 
 ## Modules Demo
 
-### Beginning Kit
+###   Beginning Kit
 
 * [Digital Push Button](https://github.com/DFRobot/WindowsIoT/wiki/Digital-Push-Button)
 * [Digital LED Light Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-LED-Light-Module)
@@ -16,7 +16,7 @@
 * [Digital Buzzer Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-Buzzer-Module)
 * [Soil Moisture Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
 
-### Advanced Kit
+###   Advanced Kit
 
 ## Application
 * [Get Application Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
