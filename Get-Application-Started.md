@@ -10,8 +10,13 @@ In order to reproduce one of the ConnectTheDots.io scenarios, you will need the 
 
 
 ### Setup Tasks
+
+Setting up your IoT solution involves several distinct steps, each of which is fully described in this project:
+
 1.  [Creating Azure](https://github.com/DFRobot/WindowsIoT/wiki/Creating-Azure)
+
 2.  [Configuring your device](https://github.com/DFRobot/WindowsIoT/wiki/Configuring-your-device)
+
 3.  [Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment)
 
 
