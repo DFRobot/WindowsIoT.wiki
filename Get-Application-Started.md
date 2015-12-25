@@ -29,4 +29,4 @@ Once you have setup the services, published the site, provisioned and connected 
 
 You should see average temperature measurements showing up in the web browser every 20 seconds.
 
-(https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
+[](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
