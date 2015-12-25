@@ -16,31 +16,31 @@ If you are following the getting started project, the next task is the sample we
 
 2.3.3 You need change some inform of this project:
 
-2.3.3.1 If you want to add some new sensor, you should create the code like this picture.
+2.3.4 If you want to add some new sensor, you should create the code like this picture.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.1.png)
 
 For example, I create a temperature sensor and call it “sensors_one”. Then I give it a MAC number, name and unit. These information will be showed on the web app.
 
-2.3.3.2 Then you need create a port to connect the sensor and web app; Follow this code you need to change these information: “serviceBusNamespace”, “keyName”, “key”, “displayName”, “organization”, and “location”. 
+2.3.5 Then you need create a port to connect the sensor and web app; Follow this code you need to change these information: “serviceBusNamespace”, “keyName”, “key”, “displayName”, “organization”, and “location”. 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.2.png)
 
-2.3.3.3. ServiceBusNamespace: choice your service bus which was build, follow this picture, I build two service bus and choice the “DFRexample-ns” for the example code:
+2.3.6 ServiceBusNamespace: choice your service bus which was build, follow this picture, I build two service bus and choice the “DFRexample-ns” for the example code:
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.3..jpg)
 
-2.3.3.4 KeyName and key: choice the DFRexample-ns service bus and click connection information, you will see Access connection information. There are some connections can be choiced, I choice “D1” for the example code and use it connect my device and web app. You need to copy the key on you code so that Web app can be recognized which data channels are connected.
+2.3.7 KeyName and key: choice the DFRexample-ns service bus and click connection information, you will see Access connection information. There are some connections can be choiced, I choice “D1” for the example code and use it connect my device and web app. You need to copy the key on you code so that Web app can be recognized which data channels are connected.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.4.png)
 
-2.3.3.5 DisplayName: This part is displayed the date types which was choiced from the sensor. I choice the temperature sensor for the example.
+2.3.8 DisplayName: This part is displayed the date types which was choiced from the sensor. I choice the temperature sensor for the example.
 
-2.3.3.6 Organization: Show your organization name or logo name;
+2.3.9 Organization: Show your organization name or logo name;
 
-2.3.3.7 Location: Work place solution name;
+2.3.10 Location: Work place solution name;
 
-NO.2.3.4 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
+NO.2.3.11 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
 These number which use red color to mark must be the same between notion 1 and this code. 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
