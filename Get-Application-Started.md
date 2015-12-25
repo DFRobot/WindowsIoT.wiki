@@ -11,6 +11,7 @@ In order to reproduce one of the ConnectTheDots.io scenarios, you will need the 
 
 ### Setup Tasks
 
+You can view the official tutorial from [this link](https://github.com/Azure/connectthedots/blob/master/GettingStarted.md)
 Setting up your IoT solution involves several distinct steps, each of which is fully described in this project:
 
 1.  [Clone or copy the project to your machine](https://github.com/DFRobot/WindowsIoT/wiki/Creating-Azure)
