@@ -1,4 +1,4 @@
-## PIR Sensor
+## Distance Sensor
 
 This is a big button which gives the first touch of the physical world.
 
@@ -32,8 +32,6 @@ namespace DFRobotWindowsIoTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        private const int LED_PIN = 13;         //Pin number of the on board LED
-        private const byte PIR_sensor = 3;       //Pin number of the on PIR(Motion) Sensor
 
 
         public MainPage()
@@ -67,33 +65,33 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             //Set the pin mode of the led.
-            arduino.pinMode(LED_PIN, PinMode.OUTPUT);
-            arduino.pinMode(PIR_sensor, PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.INPUT);
 
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
             blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
+
         private void blink(object sender, object e)
         {
-            if (arduino.digitalRead(PIR_sensor) == PinState.HIGH)  //LED state is HIGH.
-            {
-                //Turn off the LED.
-                arduino.digitalWrite(LED_PIN, PinState.HIGH);
-                //Show the message in the Output dialog.
-                Debug.WriteLine("ON");
-                //Set local LED state to Low.
-            }
-            else    //LED state is LOW.
-            {
-                //Turn on the LED.
-                arduino.digitalWrite(LED_PIN, PinState.LOW);
-                //Show the message in the Output dialog.
-                Debug.WriteLine("OFF");
-            }
+            double distance = arduino.analogRead("A5");
+
+            double range = get_gp2d12(distance);
+
+            Debug.WriteLine(range);
+            Debug.WriteLine("mm");
+
+        }
+        
+        private double get_gp2d12(double value)
+        {
+
+            if (value < 0) value = 0;
+
+            return ((67870.0/(value-3.0))-40.0);
         }
     }
 }
