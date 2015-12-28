@@ -51,8 +51,9 @@ namespace DFRobotWindowsIoTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        ushort Keyboard = 0;       //Pin number of the on Keyboard
-
+        ushort X_Axis_Value = 0;                //Pin number of the on Joystick
+        ushort Y_Axis_Value = 0;                //Pin number of the on Joystick
+        private const byte key_stick = 2;       //Pin number of the on Joystick
 
         public MainPage()
         {
@@ -86,19 +87,34 @@ namespace DFRobotWindowsIoTTempelate
         {
             //Set the pin mode of the led.
             arduino.pinMode("A5", PinMode.INPUT);
+            arduino.pinMode("A4", PinMode.INPUT);
+            arduino.pinMode(key_stick, PinMode.INPUT);
 
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
             blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
         private void blink(object sender, object e)
         {
-            Keyboard = arduino.analogRead("A5");
+            X_Axis_Value = arduino.analogRead("A5");
+            Y_Axis_Value = arduino.analogRead("A4");
 
-            Debug.WriteLine(Keyboard);
+            Debug.WriteLine("X_Axis_Value:");
+            Debug.WriteLine(X_Axis_Value);
+            Debug.WriteLine("Y_Axis_Value:");
+            Debug.WriteLine(Y_Axis_Value);
+
+            if (arduino.digitalRead(key_stick) == PinState.LOW)
+            {
+                Debug.WriteLine("Key Stute:ON");
+            }
+            else
+            {
+                Debug.WriteLine("Key Stute:OFF");
+            }
         }
     }
 }
