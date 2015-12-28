@@ -32,8 +32,6 @@ namespace DFRobotWindowsIoTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        private const int LED_PIN = 13;         //Pin number of the on board LED
-        private const byte PIR_sensor = 3;       //Pin number of the on PIR(Motion) Sensor
 
 
         public MainPage()
@@ -67,33 +65,51 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             //Set the pin mode of the led.
-            arduino.pinMode(LED_PIN, PinMode.OUTPUT);
-            arduino.pinMode(PIR_sensor, PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.INPUT);
 
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
             blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
+
         private void blink(object sender, object e)
         {
-            if (arduino.digitalRead(PIR_sensor) == PinState.HIGH)  //LED state is HIGH.
+            int uvLevel = AverageAnalogRead();
+
+            double OutputVoltage = uvLevel / 1024 * 5.0;
+
+            double uvIntensity = mapfloat(OutputVoltage, 0.99, 2.9, 0.0, 15.0);
+
+            Debug.WriteLine("UV_Sensor_Value:");
+            Debug.WriteLine(uvLevel);
+
+            Debug.WriteLine("OutputVoltage:");
+            Debug.WriteLine(OutputVoltage);
+
+            Debug.WriteLine("uvIntensity:");
+            Debug.WriteLine(uvIntensity);
+
+
+        }
+        
+        private int AverageAnalogRead()
+        {
+            byte numberofReadings = 8;
+            int runningValue = 0;
+            for(int x=0;x<numberofReadings;x++)
             {
-                //Turn off the LED.
-                arduino.digitalWrite(LED_PIN, PinState.HIGH);
-                //Show the message in the Output dialog.
-                Debug.WriteLine("ON");
-                //Set local LED state to Low.
+                runningValue += arduino.analogRead("A5");
+                runningValue /= numberofReadings;
             }
-            else    //LED state is LOW.
-            {
-                //Turn on the LED.
-                arduino.digitalWrite(LED_PIN, PinState.LOW);
-                //Show the message in the Output dialog.
-                Debug.WriteLine("OFF");
-            }
+            return (runningValue);
+        }
+
+        private double mapfloat(double x, double in_min, double in_max, double out_min, double out_max)
+        {
+            return (x - in_min) * (out_max - out_min) / (in_max - in_min) + out_min;
         }
     }
 }
