@@ -18,6 +18,8 @@
 
 ###   Advanced Kit
 
+* [PIR(Motion) Sensor](https://github.com/DFRobot/WindowsIoT/wiki/PIR-Sensor)
+
 ## Application
 [**Get Application Started**](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
 
