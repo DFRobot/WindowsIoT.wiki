@@ -1,4 +1,4 @@
-## Digital Push Button
+## PIR Sensor
 
 This is a big button which gives the first touch of the physical world.
 
