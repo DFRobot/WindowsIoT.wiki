@@ -25,7 +25,7 @@
 * [Micro Servo](https://github.com/DFRobot/WindowsIoT/wiki/Micro-Servo)
 * [UV Sensor](https://github.com/DFRobot/WindowsIoT/wiki/UV-Sensor)
 * [Distance Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Distance-Sensor)
-* [Triple Axis Accelerometer])(https://github.com/DFRobot/WindowsIoT/wiki/Triple-Axis-Accelerometer)
+* [Triple Axis Accelerometer](https://github.com/DFRobot/WindowsIoT/wiki/Triple-Axis-Accelerometer)
 
 ## Application
 [**Get Application Started**](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
