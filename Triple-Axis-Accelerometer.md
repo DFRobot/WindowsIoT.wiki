@@ -1,6 +1,6 @@
 ## Triple Axis Accelerometer
 
-This is a big button which gives the first touch of the physical world.
+3-Axis acceleration sensor is an electronic equipment which could measure the acceleration during the object motion. It could help you to analyse the target motion position or direction. The typical interactive application could be the posture recognition and action recognition, such as WII game applications. These video game device are all using internal acceleration sensor, calculate the current motion direction by conversion algorithm. And most of the recent smart device are based the same theory, like Misfit, Microsoft band .etc.
 
 ### Hardware Connection:
 
