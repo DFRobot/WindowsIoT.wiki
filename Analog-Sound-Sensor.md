@@ -5,8 +5,7 @@ This is an updated version of the Analog Sound Sensor. Analog Sound Sensor is ty
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/RaspberrySoilmoistureModule.png
-)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Sound_Sensor/3.PNG)
 
 ### Sample Code:
 
