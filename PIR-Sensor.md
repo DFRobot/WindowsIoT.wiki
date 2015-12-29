@@ -11,7 +11,21 @@ PIR sensors allow you to sense motion, almost always used to detect whether a hu
 
 #### Description:
 
-Push the button and the onboard LED will be turn on.
+If something are active,the LED of sensor is opened.
+
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/PIR_sensor/actice.png)
+
+we can see the state of the sensor from the Debug.
+
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/PIR_sensor/PIR_sensor_ON.PNG)
+
+If something are motionless,the LED of sensor is closed.
+
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/PIR_sensor/motionless.png)
+
+we can see the state of the sensor from the Debug.
+
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/PIR_sensor/PIR_sensor_OFF.PNG)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
