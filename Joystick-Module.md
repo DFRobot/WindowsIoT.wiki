@@ -5,8 +5,7 @@ Lots of robot projects need joystick. This updated joystick module V2 provides a
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/RaspberrySoilmoistureModule.png
-)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Joystick/5.PNG)
 
 ### Sample Code:
 
