@@ -1,4 +1,4 @@
-## PIR Sensor
+## Triple Axis Accelerometer
 
 This is a big button which gives the first touch of the physical world.
 
@@ -29,13 +29,12 @@ namespace DFRobotWindowsIoTTempelate
 {
     public sealed partial class MainPage : Page
     {
-        UsbSerial usb;                          //Handle the USB connction
-        RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        int Value_X = 0, Value_Y = 0, Value_Z = 0;
-        bool time10_flag = false;
-        byte time10_count = 0;
-        double Data_temp = 0.0;
+        UsbSerial usb;                               //Handle the USB connction
+        RemoteDevice arduino;                        //Handle the arduino
+        private DispatcherTimer blinkTimer;          //Timer for the LED to blink every one second
+        int Value_X = 0, Value_Y = 0, Value_Z = 0;   //define the three kind of value of the sensor
+        bool time10_flag = false;                    //flag the status of account times 
+        byte time10_count = 0;                       //To record the accelerometer times  
 
         public MainPage()
         {
