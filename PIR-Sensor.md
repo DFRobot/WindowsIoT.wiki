@@ -5,7 +5,7 @@ PIR sensors allow you to sense motion, almost always used to detect whether a hu
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/PIR_sensor/7.png)
 
 ### Sample Code:
 
