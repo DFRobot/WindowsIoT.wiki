@@ -15,20 +15,6 @@ You can test the voice by this sensor and veiw the data of the sensor in the deb
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Sound_Sensor/Sound_Sensor.PNG)
 
-1.If you put it in the dry soil, the value will be small.
-
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/11.png
-)
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/12.png
-)
-
-2.If you put it in the wettest soil, the value will be larger.
-
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/21.png
-)
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/22.png
-)
-
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
