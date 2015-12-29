@@ -1,6 +1,7 @@
 ## Joystick Module
 
-The new soil moisture sensor uses Immersion Gold which protects the nickel from oxidation. Electroless nickel immersion gold (ENIG)  has several advantages over more conventional (and cheaper) surface platings such as HASL (solder), including excellent surface planarity (particularly helpful for PCB's with large BGA packages), good oxidation resistance, and usability for untreated contact surfaces such as membrane switches and contact points.
+Lots of robot projects need joystick. This updated joystick module V2 provides an affordable solution.  Simply connect  to two analog inputs, the robot is at your commands with X,Y control. It also has a switch that is connected to a digital pin.  This joystick module can be easily connect to Arduino by our IO Expansion Shield with supplied cables.
+
 
 ### Hardware Connection:
 
