@@ -4,7 +4,7 @@ Do you need a servo for a tiny little project? Or are you seeking for an afforda
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Mrcro Servo/6.PNG)
 
 ### Sample Code:
 
