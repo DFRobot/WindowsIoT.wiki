@@ -11,10 +11,9 @@ This is an updated version of the Analog Sound Sensor. Analog Sound Sensor is ty
 
 #### Description:
 
-Display the value from the Soil Moisture Sensor on “Output” monitor.
+You can test the voice by this sensor and veiw the data of the sensor in the debug window.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/1.png
-)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Sound_Sensor/Sound_Sensor.PNG)
 
 1.If you put it in the dry soil, the value will be small.
 
