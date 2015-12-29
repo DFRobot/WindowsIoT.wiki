@@ -4,7 +4,7 @@ The Sharp distance sensors are a popular choice for many projects that require a
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/distance/4.PNG)
 
 ### Sample Code:
 
