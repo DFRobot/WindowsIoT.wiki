@@ -4,8 +4,7 @@ This keyboard uses an analog input to read the five key state which saves IO res
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/RaspberrySoilmoistureModule.png
-)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/keyboard/2.PNG)
 
 ### Sample Code:
 
