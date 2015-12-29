@@ -32,9 +32,10 @@ namespace DFRobotWindowsIoTTempelate
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
         private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        private const int LED_PIN = 13;         //Pin number of the on board LED
-        private const byte PIR_sensor = 3;       //Pin number of the on PIR(Motion) Sensor
-
+        int Value_X = 0, Value_Y = 0, Value_Z = 0;
+        bool time10_flag = false;
+        byte time10_count = 0;
+        double Data_temp = 0.0;
 
         public MainPage()
         {
@@ -67,32 +68,50 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             //Set the pin mode of the led.
-            arduino.pinMode(LED_PIN, PinMode.OUTPUT);
-            arduino.pinMode(PIR_sensor, PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.INPUT);
+            arduino.pinMode("A4", PinMode.INPUT);
+            arduino.pinMode("A3", PinMode.INPUT);
 
             //Set the timer to schedule blink() every one second.
             blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
+            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
             blinkTimer.Tick += blink;
             blinkTimer.Start();
         }
 
+
         private void blink(object sender, object e)
         {
-            if (arduino.digitalRead(PIR_sensor) == PinState.HIGH)  //LED state is HIGH.
+            Getdata();
+            if(time10_flag)
             {
-                //Turn off the LED.
-                arduino.digitalWrite(LED_PIN, PinState.HIGH);
-                //Show the message in the Output dialog.
-                Debug.WriteLine("ON");
-                //Set local LED state to Low.
+                Value_X = Value_X / 10;
+                Value_Y = Value_Y / 10;
+                Value_Z = Value_Z / 10;
+
+                Debug.WriteLine("Value_X:");
+                Debug.WriteLine(Value_X);
+                Debug.WriteLine("Value_Y:");
+                Debug.WriteLine(Value_Y);
+                Debug.WriteLine("Value_Z:");
+                Debug.WriteLine(Value_Z);
+
+                time10_flag = false;
             }
-            else    //LED state is LOW.
+
+
+        }
+        
+        private void Getdata()
+        {
+            Value_X += arduino.analogRead("A5");
+            Value_Y += arduino.analogRead("A4");
+            Value_Z += arduino.analogRead("A3");
+            time10_count++;
+            if (time10_count == 10)
             {
-                //Turn on the LED.
-                arduino.digitalWrite(LED_PIN, PinState.LOW);
-                //Show the message in the Output dialog.
-                Debug.WriteLine("OFF");
+                time10_flag = true;
+                time10_count = 0;
             }
         }
     }
