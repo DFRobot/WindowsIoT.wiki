@@ -4,7 +4,7 @@
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Digital-Push-Button/RaspberryDigitalButton.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple Axis Accelerometer/1.PNG)
 
 ### Sample Code:
 
