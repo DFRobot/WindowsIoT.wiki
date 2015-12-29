@@ -4,7 +4,7 @@
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple Axis Accelerometer/Triple Axis.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple Axis Accelerometer/Triple Axis.png)
 
 ### Sample Code:
 
