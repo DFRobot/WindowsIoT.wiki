@@ -105,9 +105,9 @@ namespace DFRobotWindowsIoTTempelate
         
         private void Getdata()
         {
-            Value_X += arduino.analogRead("A5");
+            Value_X += arduino.analogRead("A3");
             Value_Y += arduino.analogRead("A4");
-            Value_Z += arduino.analogRead("A3");
+            Value_Z += arduino.analogRead("A5");
             time10_count++;
             if (time10_count == 10)
             {
