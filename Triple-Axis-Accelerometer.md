@@ -10,7 +10,7 @@
 
 #### Description:
 
-Display the value from the UV Sensor on “Output” monitor.
+Display the value from the Triple Axis Accelerometer Sensor on “Output” monitor.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple Axis Accelerometer/Triple Axis Accelerometer.PNG)
 
