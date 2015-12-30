@@ -11,25 +11,15 @@ Lots of robot projects need joystick. This updated joystick module V2 provides a
 
 #### Description:
 
-Display the value from the Soil Moisture Sensor on “Output” monitor.
+Display the value from the Joystick module on “Output” monitor.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/1.png
-)
+If the module is motionless,this is the value.
 
-1.If you put it in the dry soil, the value will be small.
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/Joystick1.PNG)
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/11.png
-)
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/12.png
-)
+If the module is motionless,this is the value.
 
-2.If you put it in the wettest soil, the value will be larger.
-
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/21.png
-)
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/22.png
-)
-
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/Joystick.PNG)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
