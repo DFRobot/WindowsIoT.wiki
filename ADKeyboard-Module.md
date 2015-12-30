@@ -10,7 +10,8 @@ This keyboard uses an analog input to read the five key state which saves IO res
 
 #### Description:
 
-
+Each bytton corresponds to a single unique value.Like this picture.
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/keyboard/keyboard.PNG)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
