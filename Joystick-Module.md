@@ -15,11 +15,11 @@ Display the value from the Joystick module on “Output” monitor.
 
 If the module is motionless,this is the value.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/Joystick1.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Joystick/Joystick1.PNG)
 
 If the module is motionless,this is the value.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/Joystick.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Joystick/Joystick.PNG)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
