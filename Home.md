@@ -36,11 +36,11 @@ As good first task we'll walk you through building a simple temperature sensing 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
 
-[**Water plant system by IoT**](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
+[**Water plant system by IoT**]
 
 The water plant system is build by window 10 IoT. This tutoial will tell you how to build this system and use the electromic module on this technology.
 
-[Click here to Download the code](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
+[Click here to Download the code]
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/Automatic watering system.jpg)
 
