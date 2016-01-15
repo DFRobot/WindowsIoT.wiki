@@ -16,7 +16,7 @@
 * [Digital Buzzer Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-Buzzer-Module)
 * [Soil Moisture Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
 
-[Click here](http://www.dfrobot.com/index.php?route=product/product&product_id=1392&search=win10&description=true#.VpieclnEzbU) to pay for it for your project 
+[Click here](http://www.dfrobot.com/index.php?route=product/product&product_id=1392&search=win10&description=true#.VpieclnEzbU) to get it for your project.
 
 ####   Advanced Kit
 
