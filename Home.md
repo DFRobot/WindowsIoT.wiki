@@ -46,8 +46,6 @@ The water plant system is build by window 10 IoT. This tutoial will tell you how
 
 
 
-
-
 ## Advanced
 
 * [How to build your own project](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started-Full)
