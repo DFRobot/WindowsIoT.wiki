@@ -1,6 +1,5 @@
 ## Creating Azure
-**NO. 1.1.** Clone or copy the project to your machine
-NOTE: From the Step1,you have copied the protect in your computer, then you need to follow the next step
+**NO. 1.1.** [Clone or copy the project to your machine](https://github.com/Azure/connectthedots)
 
 **NO.1.2.** Creating basic Azure resources. Open the “ConnectTheDots\Azure\AzurePrep\AzurePrep.sln” solution in Visual Studio;
 
