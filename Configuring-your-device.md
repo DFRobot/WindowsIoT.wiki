@@ -45,4 +45,3 @@ These number which use red color to mark must be the same between notion 1 and t
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
 
-You can click to download the code of this project to build your own IoT system. There is other project you can download and view (Click here to view). If you have finish to build this project you can go on the next step publish website deployment.
