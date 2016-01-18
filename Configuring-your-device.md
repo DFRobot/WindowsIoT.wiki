@@ -1,6 +1,6 @@
 ##Configuring your device
 
-**NO.2.1** **You can follow the Official Tutorials from Microsoft Azure;** (Click here to view)
+**NO.2.1** [**You can follow the Official Tutorials from Microsoft Azure;** ](https://github.com/Azure/connectthedots/blob/master/Devices/DeviceSetup.md)
 
 **NO.2.2** **You need connect the dots getting started project. For this project, follow the instructions for configuring the following:**
 
