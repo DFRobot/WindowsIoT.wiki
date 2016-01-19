@@ -26,7 +26,7 @@ For example, I create a temperature sensor and call it “sensors_one”. Then I
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.2.png)
 
-2.3.6 ServiceBusNamespace: choice your service bus which was build, follow this picture, I build two service bus and choice the “DFRexample-ns” for the example code:
+2.3.6 ServiceBusNamespace: choice your service bus which was build, follow this picture, I build two service bus and choice the “DFRexample-ns” for the example code:([click here](https://manage.windowsazure.com/@dfrobotChinahotmail.onmicrosoft.com#Workspaces/ServiceBusExtension/namespaces) to visit)
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.3..jpg)
 
