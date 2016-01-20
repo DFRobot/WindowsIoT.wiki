@@ -13,12 +13,12 @@ The ML8511 is a UV sensor, which is suitable for acquiring UV intensity indoors 
 
 Display the value from the UV Sensor on “Output” monitor.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/UV_Sensor/UV_Sensor.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/UV_Sensor/UV_Sensor1.PNG)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
 1.  Modify the Code in “MainPage.xaml.cs”.
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image1111.png)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
 using Windows.UI.Xaml;
