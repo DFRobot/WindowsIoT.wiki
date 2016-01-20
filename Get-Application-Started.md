@@ -15,7 +15,7 @@ You can view the official tutorial from [this link](https://github.com/Azure/con
 
 Setting up your IoT solution involves several distinct steps, each of which is fully described in this project:
 
-1.  Clone or copy the project to your machine
+1.Clone or copy the project to your machine
 
 [To be created Azure](https://github.com/Azure/connectthedots)
 
