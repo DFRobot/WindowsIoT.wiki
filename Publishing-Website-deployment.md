@@ -55,3 +55,6 @@ NO.3.11. If you publish the web app successful and make sure the device really t
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Publish/NO.3.11..png)
 
+NO.3.12. If you want open the web app to check the date, you can open the web apps from the Microsoft Azure. Then chioce the web app which connect your device and click browse, and it will be shown in a new tab.
+
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Publish/NO.1.3.png)
