@@ -18,7 +18,7 @@ Display the value from the UV Sensor on “Output” monitor.
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
 1.  Modify the Code in “MainPage.xaml.cs”.
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image111.png)
 
   ```C#
 using Windows.UI.Xaml;
