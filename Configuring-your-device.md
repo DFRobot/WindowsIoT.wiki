@@ -12,38 +12,31 @@ If you are following the getting started project, the next task is the sample we
 
 2.3.1 [Click here](https://github.com/DFRobot/Windows-10-IoT-text-code/) to download the code and open the project file by Victual Studio 2015.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/NO.1.1.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/NO1.1.1.png)
 
-2.3.2 Before you build the project solution, you need add some existing item. You can view this tutorials to learn how to existing item. You need build this project when you finish add exiting item.
+2.3.2 You need chance some information from this project. Follow the next steps to modificate function.
 
-2.3.3 You need change some inform of this project:
-
-2.3.4 If you want to add some new sensor, you should create the code like this picture.
+2.3.2.1 Open the project from step 2.3.1, and find this code as shown in the figure. To add a new sensor, you need create the new "List" function and give it "Name", "MAC number", "feature Name" and "tab",Get the information from the figure:
+Name:sensor_one;
+MAC number:2198a348-e2f9-4438-ab23-82a3930662ac;
+Feature Name:Temperature;
+tab:F;
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.1.png)
 
-For example, I create a temperature sensor and call it “sensors_one”. Then I give it a MAC number, name and unit. These information will be showed on the web app.
-
-2.3.5 Then you need create a port to connect the sensor and web app; Follow this code you need to change these information: “serviceBusNamespace”, “keyName”, “key”, “displayName”, “organization”, and “location”. 
+2.3.2.2 Then create a port to connect the sensor and web app. To make sure it can be connected between the device and web app. you should modify the key from the figure.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.2.png)
 
-2.3.6 ServiceBusNamespace: choice your service bus which was build, follow this picture, I build two service bus and choice the “DFRexample-ns” for the example code:([click here](https://manage.windowsazure.com/@dfrobotChinahotmail.onmicrosoft.com#Workspaces/ServiceBusExtension/namespaces) to visit)
+2.3.2.3 To find the key, you should open "ServiveBus" from the Microsoft Azure as shown in this figure.Chioce one bus in Nameplace which you need to be connected. Click the "EVENT HUBS", there are two connections at the form. Choice "ehdivice" and click the "CONNECTION INFORMATION" to see the key. 
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.3..jpg)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/NO1.3.png)
 
-2.3.7 KeyName and key: choice the DFRexample-ns service bus and click connection information, you will see Access connection information. There are some connections can be choiced, I choice “D1” for the example code and use it connect my device and web app. You need to copy the key on you code so that Web app can be recognized which data channels are connected.
+2.3.2.4 you should copy the code in the project. and copy the key number to the function.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.4.png)
 
-2.3.8 DisplayName: This part is displayed the date types which was choiced from the sensor. I choice the temperature sensor for the example.
-
-2.3.9 Organization: Show your organization name or logo name;
-
-2.3.10 Location: Work place solution name;
-
-2.3.11 Then we need to send the date which from the sensor. The next code is send the date. Remember one thing about this: “item.guid ==”2198a348-e2f9-4438-ab23-ab23-82a3930662ac”
-These number which use red color to mark must be the same between notion 1 and this code. 
+2.3.3 the final function is to be send the date to the web app. Give the value to the sensor1.value.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
 
