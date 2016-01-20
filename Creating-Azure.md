@@ -11,7 +11,7 @@
 
 **NO.1.4.**Then run this application, you can hit F5 in Visual Studio or double clicking on the “azureprep.exe” file;
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.4..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create Azure/Create Azure/NO.1.4.1.png)
 
 **NO.1.5.**The application will ask you for several things: You will get this window and just wait for it, then to take your Microsoft account to sign in;
 
