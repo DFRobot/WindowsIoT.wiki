@@ -32,7 +32,7 @@ If you are following the getting started project, the next task is the sample we
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.2.png)
 
-2.3.2.3 To find the key, you should open "ServiveBus" from the Microsoft Azure as shown in this figure.Chioce one bus in Nameplace which you need to be connected. Click the "EVENT HUBS", there are two connections at the form. Choice "ehdivice" and click the "CONNECTION INFORMATION" to see the key. ([click here](https://manage.windowsazure.com/@dfrobotChinahotmail.onmicrosoft.com#Workspaces/ServiceBusExtension/namespaces) to visit the Internet)
+2.3.2.3 To find the key, you should open "ServiveBus" from the Microsoft Azure as shown in this figure.Chioce one bus in Nameplace which you need to be connected. Click the "EVENT HUBS", there are two connections at the form. Choice "ehdivice" and click the "CONNECTION INFORMATION" to see the key. ([click here](https://manage.windowsazure.com/@dfrobotChinahotmail.onmicrosoft.com#Workspaces/ServiceBusExtension/namespaces) to view)
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/NO1.3.png)
 
