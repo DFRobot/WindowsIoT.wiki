@@ -16,7 +16,7 @@ You can use this sensor to measure distance like this one on the picture.
 
 Display the value from the UV Sensor on “Output” monitor.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/distance/distance.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/distance/distance1.PNG)
 
 
 #### Steps:
