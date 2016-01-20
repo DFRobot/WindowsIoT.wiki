@@ -15,7 +15,13 @@ You can view the official tutorial from [this link](https://github.com/Azure/con
 
 Setting up your IoT solution involves several distinct steps, each of which is fully described in this project:
 
-1.  [Clone or copy the project to your machine](https://github.com/DFRobot/Windows-10-IoT-text-code/)
+1.  Clone or copy the project to your machine
+
+[The code is to be created Azure](https://github.com/Azure/connectthedots)
+
+[The code is to be connected between your device and the web app.](https://github.com/DFRobot/Windows-10-IoT-text-code/)
+
+Notion:you also download the code from each step.
 
 2.  [Creating Azure](https://github.com/DFRobot/WindowsIoT/wiki/Creating-Azure)
 
