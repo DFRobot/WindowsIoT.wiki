@@ -12,6 +12,8 @@ If you are following the getting started project, the next task is the sample we
 
 2.3.1 [Click here](https://github.com/DFRobot/Windows-10-IoT-text-code/) to download the code and open the project file by Victual Studio 2015.
 
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/NO.1.1.png)
+
 2.3.2 Before you build the project solution, you need add some existing item. You can view this tutorials to learn how to existing item. You need build this project when you finish add exiting item.
 
 2.3.3 You need change some inform of this project:
