@@ -42,7 +42,7 @@ If you are following the getting started project, the next task is the sample we
 
 2.3.3 the final function is to be send the date to the web app. Give the value to the sensor1.value.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2+.3.3.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
 
 You can view the next step [Plublish the Web](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment) when you finish this step.
 
