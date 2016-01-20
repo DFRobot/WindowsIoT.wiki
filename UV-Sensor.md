@@ -85,7 +85,7 @@ namespace DFRobotWindowsIoTTempelate
             double OutputVoltage = uvLevel / 1024 * 5.0;
 
             double uvIntensity = mapfloat(OutputVoltage, 0.99, 2.9, 0.0, 15.0);
-if (uvIntensity <= 0) uvIntensity = 0;
+            if (uvIntensity <= 0) uvIntensity = 0;
 
             Debug.WriteLine("UV_Sensor_Value:");
             Debug.WriteLine(uvLevel);
@@ -98,12 +98,12 @@ if (uvIntensity <= 0) uvIntensity = 0;
 
 
         }
-        
+
         private int AverageAnalogRead()
         {
             byte numberofReadings = 8;
             int runningValue = 0;
-            for(int x=0;x<numberofReadings;x++)
+            for (int x = 0; x < numberofReadings; x++)
             {
                 runningValue += arduino.analogRead("A5");
                 runningValue /= numberofReadings;
