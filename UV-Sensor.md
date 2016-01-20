@@ -85,6 +85,7 @@ namespace DFRobotWindowsIoTTempelate
             double OutputVoltage = uvLevel / 1024 * 5.0;
 
             double uvIntensity = mapfloat(OutputVoltage, 0.99, 2.9, 0.0, 15.0);
+if (uvIntensity <= 0) uvIntensity = 0;
 
             Debug.WriteLine("UV_Sensor_Value:");
             Debug.WriteLine(uvLevel);
