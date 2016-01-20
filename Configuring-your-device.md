@@ -18,10 +18,13 @@ If you are following the getting started project, the next task is the sample we
 
 2.3.2.1 Open the project from step 2.3.1, and find this code as shown in the figure. To add a new sensor, you need create the new "List" function and give it "Name", "MAC number", "feature Name" and "tab",Get the information from the figure:
 
-Name:sensor_one;
-MAC number:2198a348-e2f9-4438-ab23-82a3930662ac;
-Feature Name:Temperature;
-tab:F;
+**Name:**sensor_one;
+
+**MAC number:**2198a348-e2f9-4438-ab23-82a3930662ac;
+
+**Feature Name:**Temperature;
+
+**tab:**F;
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.2.1.png)
 
