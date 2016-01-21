@@ -4,7 +4,7 @@ The water plant system is build by window 10 IoT. This tutoial will tell you how
 
 ### Hardware Connection:
 
-![]()
+![](https://github.com/DFRobot/WindowsIoT/blob/master/Resource/Image/Application/Waterplantsystem/waterplant.png)
 
 #### Description:
 
