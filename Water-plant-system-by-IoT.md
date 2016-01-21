@@ -12,6 +12,7 @@ The water plant system is build by window 10 IoT. This tutoial will tell you how
 #### Steps:
 
 1.[Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
+
 2.Modify the Code in “MainPage.xaml.cs”.
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
