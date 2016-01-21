@@ -93,28 +93,28 @@ namespace Waterplantsystem
             arduino.DeviceReady += onDeviceReady;
             usb.begin(57600, SerialConfig.SERIAL_8N1);
 
-            ctdHelper1 = new ConnectTheDotsHelper(serviceBusNamespace: "exampleiot-ns",
+            ctdHelper1 = new ConnectTheDotsHelper(serviceBusNamespace: "exampleiot-ns",//choice the serviceBusNamespace at here like "exampleIoT-ns"
                 eventHubName: "ehdevices",
                 keyName: "D1",
-                key: "*************************",
+                key: "*************************",//copy the key which come from D1 connection of "ehdevices"
                 displayName: "Temperature",
                 organization: "DFRobot",
                 location: "Shanghai",
                 sensorList: sensors_one);
 
-            ctdHelper2 = new ConnectTheDotsHelper(serviceBusNamespace: "exampleiot-ns",
+            ctdHelper2 = new ConnectTheDotsHelper(serviceBusNamespace: "exampleiot-ns",//choice the serviceBusNamespace at here like "exampleIoT-ns"
                 eventHubName: "ehdevices",
                 keyName: "D2",
-                key: "*************************",
+                key: "*************************",//copy the key which come from D2 connection of "ehdevices"
                 displayName: "light",
                 organization: "DFRobot",
                 location: "Shanghai",
                 sensorList: sensors_two);
 
-            ctdHelper3 = new ConnectTheDotsHelper(serviceBusNamespace: "exampleiot-ns",
+            ctdHelper3 = new ConnectTheDotsHelper(serviceBusNamespace: "exampleiot-ns",//choice the serviceBusNamespace at here like "exampleIoT-ns"
                 eventHubName: "ehdevices",
                 keyName: "D3",
-                key: "*************************",
+                key: "*************************",//copy the key which come from D3 connection of "ehdevices"
                 displayName: "humidity",
                 organization: "DFRobot",
                 location: "Shanghai",
