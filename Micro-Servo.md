@@ -10,7 +10,8 @@ Do you need a servo for a tiny little project? Or are you seeking for an afforda
 
 #### Description:
 
-*******
+To sweep the sevor is the main function of this sample code,The angle is changed from this figure.
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Mrcro Servo/7.PNG)
 
 
 #### Steps:
