@@ -63,7 +63,7 @@ namespace DFRobotWindowsIoTTempelate
 
         private void setup()
         {
-            arduino.pinMode(9, PinMode.SERVO);
+            arduino.pinMode(3, PinMode.SERVO);
             blinkTimer = new DispatcherTimer();
             blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
             blinkTimer.Tick += blink;
