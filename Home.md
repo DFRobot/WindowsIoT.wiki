@@ -29,8 +29,8 @@
 * [Distance Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Distance-Sensor)
 * [Triple Axis Accelerometer](https://github.com/DFRobot/WindowsIoT/wiki/Triple-Axis-Accelerometer)
 
-## Application
-[**Get Started for building IoT**](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
+### Application
+#### [**Get Started for building IoT**](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
 
 As good first task we'll walk you through building a simple temperature sensing network. It can be built quickly and easily with minimal knowledge of programming or Microsoft Azure, using commodity devices available locally or online - for example an Arduino UNO board with a weather shield, connected to a Raspberry Pi sending data to an Azure website.
 
@@ -38,7 +38,7 @@ As good first task we'll walk you through building a simple temperature sensing 
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
 
-[**Water plant system by IoT**](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
+#### [**Water plant system by IoT**](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
 
 The water plant system is build by window 10 IoT. This tutoial will tell you how to build this system and use the electromic modules on this technology.We will use this technology to build a simply application: Automatic plant watering system. It plant a potting when you leave it. To watch the data of this system, you can sign in the Microsoft Azure and open the web to visit. 
 
