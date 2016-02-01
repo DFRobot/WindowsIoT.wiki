@@ -78,7 +78,7 @@ namespace DFRobotWindowsIoTTempelate
         {
             if(flag)
             {
-                arduino.analogWrite(9, 180);
+                arduino.analogWrite(3, 180);
                 flag = false;
                 Debug.WriteLine("180`");
             }
@@ -86,7 +86,7 @@ namespace DFRobotWindowsIoTTempelate
             else
             {
                 flag = true;
-                arduino.analogWrite(9,0);
+                arduino.analogWrite(3,0);
                 Debug.WriteLine("0`");
             }
                    
