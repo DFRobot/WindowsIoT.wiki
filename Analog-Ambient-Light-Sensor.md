@@ -22,7 +22,6 @@ The value will be large in the daytime and small at night.
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/g24907.jpg
 )
-
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/22.png
 )
 
