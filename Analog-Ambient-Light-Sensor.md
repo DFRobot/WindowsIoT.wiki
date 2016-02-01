@@ -20,14 +20,15 @@ The value will be large in the daytime and small at night.
 
 1.When you cover the sensor, the value will be small.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/21.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/g24907.jpg
 )
+
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/22.png
 )
 
 2.When you put it under the light,the value will be larger
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/31.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/g25641.jpg
 )
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Ambient-Light-Sensor/32.png
 )
