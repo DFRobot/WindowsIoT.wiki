@@ -39,7 +39,6 @@ The value will be large in the daytime and small at night.
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
-
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
@@ -53,7 +52,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer readAmbientTimer;     //Timer for the LED to readAmbient every one second
         ushort Ambient_light = 0;
 
         public MainPage()
@@ -87,14 +86,14 @@ namespace DFRobotWindowsIoTTempelate
         {
             arduino.pinMode("A5", PinMode.INPUT);
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(20);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule readAmbient() every one second.
+            readAmbientTimer = new DispatcherTimer();
+            readAmbientTimer.Interval = TimeSpan.FromMilliseconds(20);
+            readAmbientTimer.Tick += readAmbient;
+            readAmbientTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void readAmbient(object sender, object e)
         {
             Ambient_light = arduino.analogRead("A5");
 
@@ -102,5 +101,4 @@ namespace DFRobotWindowsIoTTempelate
         }
     }
 }
-
   ```
