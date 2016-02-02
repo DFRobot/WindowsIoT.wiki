@@ -31,8 +31,8 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer readAmbientTimer;     //Timer for the LED to readAmbient every one second
-        ushort Ambient_light = 0;
+        private DispatcherTimer readRotationtime;     //Timer for the LED to readRotation every one second
+        ushort Rotation = 0;
 
         public MainPage()
         {
@@ -65,18 +65,18 @@ namespace DFRobotWindowsIoTTempelate
         {
             arduino.pinMode("A5", PinMode.INPUT);
 
-            //Set the timer to schedule readAmbient() every one second.
-            readAmbientTimer = new DispatcherTimer();
-            readAmbientTimer.Interval = TimeSpan.FromMilliseconds(20);
-            readAmbientTimer.Tick += readAmbient;
-            readAmbientTimer.Start();
+            //Set the timer to schedule readRotation() every one second.
+            readRotationtime = new DispatcherTimer();
+            readRotationtime.Interval = TimeSpan.FromMilliseconds(20);
+            readRotationtime.Tick += readRotation;
+            readRotationtime.Start();
         }
 
-        private void readAmbient(object sender, object e)
+        private void readRotation(object sender, object e)
         {
-            Ambient_light = arduino.analogRead("A5");
+            Rotation = arduino.analogRead("A5");
 
-            Debug.WriteLine(Ambient_light);
+            Debug.WriteLine(Rotation);
         }
     }
 }
