@@ -19,8 +19,6 @@ Push the button and the LED will be turn on.
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
-
-
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
@@ -34,7 +32,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textRelayTimer;     //Timer for the LED to textRelay every one second
         private const int KEY_PIN = 2;
         private const int Relay = 13;
 
@@ -69,16 +67,16 @@ namespace DFRobotWindowsIoTTempelate
         {
             arduino.pinMode(KEY_PIN, PinMode.INPUT);
             arduino.pinMode(Relay, PinMode.OUTPUT);
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textRelay() every one second.
+            textRelayTimer = new DispatcherTimer();
+            textRelayTimer.Interval = TimeSpan.FromMilliseconds(50);
+            textRelayTimer.Tick += textRelay;
+            textRelayTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void textRelay(object sender, object e)
         {
-            if(arduino.digitalRead(KEY_PIN)==PinState.HIGH)
+            if (arduino.digitalRead(KEY_PIN) == PinState.HIGH)
             {
                 arduino.digitalWrite(Relay, PinState.HIGH);
             }
@@ -89,6 +87,4 @@ namespace DFRobotWindowsIoTTempelate
         }
     }
 }
-
-
   ```
