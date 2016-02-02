@@ -16,6 +16,23 @@ In this tutorial, you can get stared with the windows 10 IoT through the Basic D
 *  HDMI Cable
 *  Micro USB Cable for Power Supply
 
+### Set up your PC
+
+1.  Make sure you are running Windows 10 (version 10.0.10240) or better.
+1.  [Download Visual Studio 2015 Here](https://www.visualstudio.com/downloads/download-visual-studio-vs)
+
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image2.jpeg)
+1.  Install It, remember to select the “Universal Windows App Development Tools”:
+
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image3.jpeg)
+1.  Enable developer mode on your windows 10
+
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image4.jpeg)
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image5.jpeg)
+
+  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image6.jpeg)
+
+
 ### Hardware Connection:
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image1.jpeg)
@@ -33,21 +50,6 @@ In this tutorial, you can get stared with the windows 10 IoT through the Basic D
 1.  After windows 10 IOT is successfully booted. Some basic device information is there and you can use your mouse to control it.
 
 8. [Instull the win10 IoT system into the MicroSD memory](https://github.com/DFRobot/WindowsIoT/wiki/Set-up-the-Raspberry-Pi)
-### Set up your PC
-
-1.  Make sure you are running Windows 10 (version 10.0.10240) or better.
-1.  [Download Visual Studio 2015 Here](https://www.visualstudio.com/downloads/download-visual-studio-vs)
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image2.jpeg)
-1.  Install It, remember to select the “Universal Windows App Development Tools”:
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image3.jpeg)
-1.  Enable developer mode on your windows 10
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image4.jpeg)
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image5.jpeg)
-
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image6.jpeg)
 
 ### Blink Demo:
 1.  [Download the “DFRobotWindowsIoTTempelate” ](https://github.com/DFRobot/DFRobotWindowsIoTTempelate)
