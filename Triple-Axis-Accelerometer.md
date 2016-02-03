@@ -33,7 +33,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                               //Handle the USB connction
         RemoteDevice arduino;                        //Handle the arduino
-        private DispatcherTimer blinkTimer;          //Timer for the LED to blink every one second
+        private DispatcherTimer textAccelerometerTimer;          //Timer for the LED to textAccelerometer every one second
         int Value_X = 0, Value_Y = 0, Value_Z = 0;   //define the three kind of value of the sensor
         bool time10_flag = false;                    //flag the status of count times 
         byte time10_count = 0;                       //To record the accelerometer times  
@@ -73,18 +73,18 @@ namespace DFRobotWindowsIoTTempelate
             arduino.pinMode("A4", PinMode.INPUT);
             arduino.pinMode("A3", PinMode.INPUT);
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textAccelerometer() every one second.
+            textAccelerometerTimer = new DispatcherTimer();
+            textAccelerometerTimer.Interval = TimeSpan.FromMilliseconds(50);
+            textAccelerometerTimer.Tick += textAccelerometer;
+            textAccelerometerTimer.Start();
         }
 
 
-        private void blink(object sender, object e)
+        private void textAccelerometer(object sender, object e)
         {
             Getdata();
-            if(time10_flag)
+            if (time10_flag)
             {
                 Value_X = Value_X / 10;
                 Value_Y = Value_Y / 10;
@@ -102,7 +102,7 @@ namespace DFRobotWindowsIoTTempelate
 
 
         }
-        
+
         private void Getdata()
         {
             Value_X += arduino.analogRead("A3");
