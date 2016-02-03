@@ -35,7 +35,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textSoundsensorTimer;     //Timer for the LED to textSoundsensor every one second
         ushort Sound_sensor = 0;       //Pin number of the on Keyboard
 
 
@@ -72,14 +72,14 @@ namespace DFRobotWindowsIoTTempelate
             //Set the pin mode of the led.
             arduino.pinMode("A5", PinMode.INPUT);
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textSoundsensor() every one second.
+            textSoundsensorTimer = new DispatcherTimer();
+            textSoundsensorTimer.Interval = TimeSpan.FromMilliseconds(500);
+            textSoundsensorTimer.Tick += textSoundsensor;
+            textSoundsensorTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void textSoundsensor(object sender, object e)
         {
             Sound_sensor = arduino.analogRead("A5");
 
