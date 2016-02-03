@@ -19,7 +19,6 @@ You will hear the sound about "di di di ………"
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
-
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
 using Microsoft.Maker.RemoteWiring;
@@ -33,7 +32,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textBuzzerTimer;     //Timer for the LED to textBuzzer every one second
 
         private const int Buzzer = 2;
         bool buzzer_flag = false;
@@ -68,18 +67,18 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             arduino.pinMode(Buzzer, PinMode.OUTPUT);
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(200);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textBuzzer() every one second.
+            textBuzzerTimer = new DispatcherTimer();
+            textBuzzerTimer.Interval = TimeSpan.FromMilliseconds(200);
+            textBuzzerTimer.Tick += textBuzzer;
+            textBuzzerTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void textBuzzer(object sender, object e)
         {
             buzzer_flag = !buzzer_flag;
 
-            if(buzzer_flag)
+            if (buzzer_flag)
             {
                 arduino.digitalWrite(Buzzer, PinState.HIGH);
             }
@@ -90,6 +89,5 @@ namespace DFRobotWindowsIoTTempelate
         }
     }
 }
-
 
   ```
