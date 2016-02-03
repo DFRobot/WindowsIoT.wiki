@@ -46,7 +46,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textPIRsensorTimer;     //Timer for the LED to textPIRsensor every one second
         private const int LED_PIN = 13;         //Pin number of the on board LED
         private const byte PIR_sensor = 3;       //Pin number of the on PIR(Motion) Sensor
 
@@ -85,14 +85,14 @@ namespace DFRobotWindowsIoTTempelate
             arduino.pinMode(LED_PIN, PinMode.OUTPUT);
             arduino.pinMode(PIR_sensor, PinMode.INPUT);
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textPIRsensor() every one second.
+            textPIRsensorTimer = new DispatcherTimer();
+            textPIRsensorTimer.Interval = TimeSpan.FromMilliseconds(500);
+            textPIRsensorTimer.Tick += textPIRsensor;
+            textPIRsensorTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void textPIRsensor(object sender, object e)
         {
             if (arduino.digitalRead(PIR_sensor) == PinState.HIGH)  //LED state is HIGH.
             {
