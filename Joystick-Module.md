@@ -40,7 +40,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textAxisValueTimer;     //Timer for the LED to textAxisValue every one second
         ushort X_Axis_Value = 0;                //Pin number of the on Joystick
         ushort Y_Axis_Value = 0;                //Pin number of the on Joystick
         private const byte key_stick = 2;       //Pin number of the on Joystick
@@ -80,14 +80,14 @@ namespace DFRobotWindowsIoTTempelate
             arduino.pinMode("A4", PinMode.INPUT);
             arduino.pinMode(key_stick, PinMode.INPUT);
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textAxisValue() every one second.
+            textAxisValueTimer = new DispatcherTimer();
+            textAxisValueTimer.Interval = TimeSpan.FromMilliseconds(50);
+            textAxisValueTimer.Tick += textAxisValue;
+            textAxisValueTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void textAxisValue(object sender, object e)
         {
             X_Axis_Value = arduino.analogRead("A5");
             Y_Axis_Value = arduino.analogRead("A4");
