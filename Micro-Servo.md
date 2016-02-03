@@ -34,7 +34,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textServoTimer;     //Timer for the LED to textServo every one second
 
 
         public MainPage()
@@ -66,17 +66,17 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             arduino.pinMode(3, PinMode.SERVO);
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(500);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            textServoTimer = new DispatcherTimer();
+            textServoTimer.Interval = TimeSpan.FromMilliseconds(500);
+            textServoTimer.Tick += textServo;
+            textServoTimer.Start();
         }
 
         private bool flag;
 
-        private void blink(object sender, object e)
+        private void textServo(object sender, object e)
         {
-            if(flag)
+            if (flag)
             {
                 arduino.analogWrite(3, 180);
                 flag = false;
@@ -86,10 +86,10 @@ namespace DFRobotWindowsIoTTempelate
             else
             {
                 flag = true;
-                arduino.analogWrite(3,0);
+                arduino.analogWrite(3, 0);
                 Debug.WriteLine("0`");
             }
-                   
+
         }
 
     }
