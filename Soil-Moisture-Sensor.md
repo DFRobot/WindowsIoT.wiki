@@ -37,7 +37,6 @@ Display the value from the Soil Moisture Sensor on “Output” monitor.
   ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
 
   ```C#
-
 using Windows.UI.Xaml;
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
@@ -52,8 +51,8 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
-        //PinState Last_Key_Value = 0;
+        private DispatcherTimer textMoistureTimer;     //Timer for the LED to textMoisture every one second
+                                                //PinState Last_Key_Value = 0;
         ushort Moisture = 0;
 
         public MainPage()
@@ -86,14 +85,14 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             arduino.pinMode("A5", PinMode.INPUT);
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(10);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textMoisture() every one second.
+            textMoistureTimer = new DispatcherTimer();
+            textMoistureTimer.Interval = TimeSpan.FromMilliseconds(10);
+            textMoistureTimer.Tick += textMoisture;
+            textMoistureTimer.Start();
         }
 
-        private void blink(object sender, object e)
+        private void textMoisture(object sender, object e)
         {
             Moisture = arduino.analogRead("A5");
 
@@ -101,6 +100,5 @@ namespace DFRobotWindowsIoTTempelate
         }
     }
 }
-
 
   ```
