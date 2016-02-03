@@ -38,7 +38,7 @@ namespace DFRobotWindowsIoTTempelate
     {
         UsbSerial usb;                          //Handle the USB connction
         RemoteDevice arduino;                   //Handle the arduino
-        private DispatcherTimer blinkTimer;     //Timer for the LED to blink every one second
+        private DispatcherTimer textDistanceTimer;     //Timer for the LED to textDistance every one second
 
 
         public MainPage()
@@ -74,15 +74,15 @@ namespace DFRobotWindowsIoTTempelate
             //Set the pin mode of the led.
             arduino.pinMode("A5", PinMode.INPUT);
 
-            //Set the timer to schedule blink() every one second.
-            blinkTimer = new DispatcherTimer();
-            blinkTimer.Interval = TimeSpan.FromMilliseconds(50);
-            blinkTimer.Tick += blink;
-            blinkTimer.Start();
+            //Set the timer to schedule textDistance() every one second.
+            textDistanceTimer = new DispatcherTimer();
+            textDistanceTimer.Interval = TimeSpan.FromMilliseconds(50);
+            textDistanceTimer.Tick += textDistance;
+            textDistanceTimer.Start();
         }
 
 
-        private void blink(object sender, object e)
+        private void textDistance(object sender, object e)
         {
             double distance = arduino.analogRead("A5");
 
@@ -92,13 +92,13 @@ namespace DFRobotWindowsIoTTempelate
             Debug.WriteLine("mm");
 
         }
-        
+
         private double get_gp2d12(double value)
         {
 
             if (value < 0) value = 0;
 
-            return ((67870.0/(value-3.0))-40.0);
+            return ((67870.0 / (value - 3.0)) - 40.0);
         }
     }
 }
