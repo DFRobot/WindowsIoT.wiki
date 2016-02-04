@@ -10,6 +10,8 @@
 
 ####   Beginning Kit
 
+[Click here](http://www.dfrobot.com/index.php?route=product/product&product_id=1392&search=win10&description=true#.VpieclnEzbU) to get Beginner Kit.
+
 * [Digital Push Button](https://github.com/DFRobot/WindowsIoT/wiki/Digital-Push-Button)
 * [Digital LED Light Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-LED-Light-Module)
 * [LM35 Analog Linear Temperature Sensor](https://github.com/DFRobot/WindowsIoT/wiki/LM35-Analog-Linear-Temperature-Sensor)
@@ -19,9 +21,11 @@
 * [Digital Buzzer Module](https://github.com/DFRobot/WindowsIoT/wiki/Digital-Buzzer-Module)
 * [Soil Moisture Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Soil-Moisture-Sensor)
 
-[Click here](http://www.dfrobot.com/index.php?route=product/product&product_id=1392&search=win10&description=true#.VpieclnEzbU) to get it for your project.
-
 ####   Advanced Kit
+
+[Click here](http://www.dfrobot.com/index.php?route=product/product&product_id=1398&search=win10&description=true#.VrL_59Aoqns) to get Advanced Kit for Raspberry Pi 2 (Windows 10 IoT Compatible).
+
+[Click here](http://www.dfrobot.com/index.php?route=product/product&product_id=1399&search=win10&description=true#.VrL_6dAoqns) to get Advanced Kit for Raspberry Pi 2 without Pi (Windows 10 IoT Compatible).
 
 * [PIR(Motion) Sensor](https://github.com/DFRobot/WindowsIoT/wiki/PIR-Sensor)
 * [Analog Sound Sensor](https://github.com/DFRobot/WindowsIoT/wiki/Analog-Sound-Sensor)
