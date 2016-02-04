@@ -1,7 +1,10 @@
 # Windows 10 IoT Beginner Kit
 
 ## Basic Tutorial
+
 * [Get Started](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
+
+* [Get Started for building IoT](https://github.com/DFRobot/WindowsIoT/wiki/Get-Application-Started)
 
 ## Modules Demo
 
