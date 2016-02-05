@@ -63,7 +63,7 @@ namespace DFRobotWindowsIoTTempelate
 
         private void setup()
         {
-            arduino.pinMode("A5", PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.ANALOG);
 
             //Set the timer to schedule readRotation() every one second.
             readRotationtime = new DispatcherTimer();
