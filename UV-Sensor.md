@@ -82,7 +82,7 @@ namespace DFRobotWindowsIoTTempelate
         {
             int uvLevel = AverageAnalogRead();
 
-            double OutputVoltage = uvLevel / 1024 * 5.0;
+            double OutputVoltage = uvLevel / 1024 * 5;
 
             double uvIntensity = mapfloat(OutputVoltage, 0.99, 2.9, 0.0, 15.0);
             if (uvIntensity <= 0) uvIntensity = 0;
