@@ -1,8 +1,14 @@
 ## Building this system
 
+* 1.Hardware Connecting;
+* 2.Connecting beteen Vistual Studio and device
+* 3.Running your project
+
 ### Hardware Connection:
 
 ![](https://github.com/DFRobot/WindowsIoT/blob/master/Resource/Image/Application/Waterplantsystem/waterplant.png)
+
+Connecting all the module on the Raspberry as this figure shown.
 
 #### Description:
 
