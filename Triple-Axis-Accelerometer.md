@@ -69,9 +69,9 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             //Set the pin mode of the led.
-            arduino.pinMode("A5", PinMode.INPUT);
-            arduino.pinMode("A4", PinMode.INPUT);
-            arduino.pinMode("A3", PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.ANALOG);
+            arduino.pinMode("A4", PinMode.ANALOG);
+            arduino.pinMode("A3", PinMode.ANALOG);
 
             //Set the timer to schedule textAccelerometer() every one second.
             textAccelerometerTimer = new DispatcherTimer();
