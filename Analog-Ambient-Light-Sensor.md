@@ -84,7 +84,7 @@ namespace DFRobotWindowsIoTTempelate
 
         private void setup()
         {
-            arduino.pinMode("A5", PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.ANALOG);
 
             //Set the timer to schedule readAmbient() every one second.
             readAmbientTimer = new DispatcherTimer();
