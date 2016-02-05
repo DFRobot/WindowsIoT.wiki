@@ -10,7 +10,7 @@
 
 Connecting all the module on the Raspberry as this figure shown.
 
-### 2.Connecting beteen Vistual Studio and device
+### 2.Connecting between Vistual Studio and device
 
 
 ### 3.Running your project
