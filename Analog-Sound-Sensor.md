@@ -70,7 +70,7 @@ namespace DFRobotWindowsIoTTempelate
         private void setup()
         {
             //Set the pin mode of the led.
-            arduino.pinMode("A5", PinMode.INPUT);
+            arduino.pinMode("A5", PinMode.ANALOG);
 
             //Set the timer to schedule textSoundsensor() every one second.
             textSoundsensorTimer = new DispatcherTimer();
