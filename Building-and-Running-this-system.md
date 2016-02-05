@@ -11,7 +11,7 @@
 Connecting all the module on the Raspberry as this figure shown.
 
 ### 2.Connecting between Vistual Studio and device
-* 1.make sure your system online;
+* 1.make sure your Raspberry system online;
 * 2.Open your project by Visual Studio;
 ![](https://github.com/DFRobot/WindowsIoT/blob/master/Resource/Image/Application/Waterplantsystem/1.PNG)
 * 3.Build solation for this project;
