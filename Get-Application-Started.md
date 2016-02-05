@@ -17,17 +17,17 @@ Setting up your IoT solution involves several distinct steps, each of which is f
 
 1.Clone or copy the project to your machine
 
-[Create Azure](https://github.com/Azure/connectthedots)
+[Creating Azure](https://github.com/Azure/connectthedots)
 
-[Connected device](https://github.com/DFRobot/Windows-10-IoT-text-code/)
+[Connecting device](https://github.com/DFRobot/Windows-10-IoT-text-code/)
 
 Notion:you also download the code from each step.
 
-2.[Creating Azure](https://github.com/DFRobot/WindowsIoT/wiki/Creating-Azure)
+2.[Creating Azure Server](https://github.com/DFRobot/WindowsIoT/wiki/Creating-Azure)
 
-3.[Configuring your device](https://github.com/DFRobot/WindowsIoT/wiki/Configuring-your-device)
+3.[Configuring your Raspbery Pi](https://github.com/DFRobot/WindowsIoT/wiki/Configuring-your-device)
 
-4.[Publishing Website deployment](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment)
+4.[Publishing Website on Azure Server](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment)
 
 ### Run the scenario
 
