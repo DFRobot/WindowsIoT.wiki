@@ -4,22 +4,18 @@
 * 2.Connecting beteen Vistual Studio and device
 * 3.Running your project
 
-### Hardware Connection:
+### 1.Hardware Connection
 
 ![](https://github.com/DFRobot/WindowsIoT/blob/master/Resource/Image/Application/Waterplantsystem/waterplant.png)
 
 Connecting all the module on the Raspberry as this figure shown.
 
-#### Description:
+### 2.Connecting beteen Vistual Studio and device
 
 
-#### Steps:
+### 3.Running your project
 
-1.[Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
-
-2.Modify the Code in “MainPage.xaml.cs”.
-  ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started/image11.jpeg)
-
+### Example code
   ```C#
 using System;
 using System.Collections.Generic;
