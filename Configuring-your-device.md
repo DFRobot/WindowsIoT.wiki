@@ -42,6 +42,4 @@ If you are following the getting started project, the next task is the sample we
 
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Device/2.3.3.png)
 
-You can view the next step [Plublish the Web](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment) when you finish this step.
-
 [**You can follow the Official Tutorials from Microsoft Azure;** ](https://github.com/Azure/connectthedots/blob/master/Devices/DeviceSetup.md)
