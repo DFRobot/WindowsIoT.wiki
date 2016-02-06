@@ -12,5 +12,5 @@ The water plant system is build by window 10 IoT. This tutoial will tell you how
 
 * 4.[Public website on Azure Server](https://github.com/DFRobot/WindowsIoT/wiki/Publishing-Website-deployment)
 
-* 5.[building and Running this system](https://github.com/DFRobot/WindowsIoT/wiki/Running your project)
+* 5.[building and Running this system](https://github.com/DFRobot/WindowsIoT/wiki/Building and Running this system)
 
