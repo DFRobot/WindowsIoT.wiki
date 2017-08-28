@@ -35,5 +35,5 @@ The windows 10 IOT is successfully booted. Some basic device information is here
 5.Upload the sketch  
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started-Full/image19.png)
 
-6.Upload Down  
+6.Upload Done  
 ![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Get-Started-Full/image20.png)
