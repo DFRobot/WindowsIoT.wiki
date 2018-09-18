@@ -4,7 +4,7 @@
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple Axis Accelerometer/Triple Axis.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple%20Axis%20Accelerometer/Triple%20Axis.png)
 
 ### Sample Code:
 
@@ -12,7 +12,7 @@
 
 Display the value from the Triple Axis Accelerometer Sensor on “Output” monitor.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple Axis Accelerometer/Triple Axis Accelerometer.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Triple%20Axis%20Accelerometer/Triple%20Axis%20Accelerometer.PNG)
 
 #### Steps:
 1.  [Get Started Tutorial](https://github.com/DFRobot/WindowsIoT/wiki/Get-Started)
