@@ -4,7 +4,7 @@ Here is the simplest sound making module that you can use High/Low to drive it. 
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Buzzer Module/RaspberryBuzzerModule.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Buzzer%20Module/RaspberryBuzzerModule.png
 )
 
 ### Sample Code:
