@@ -27,15 +27,15 @@
 
 **NO.1.8.** Next set name for Service Bus and choice location where it is close to your work locations.( For example, I work at Shanghai, so I choice NO. 13 Japan West);
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create%20Azure/Create Azure/NO.1.8..jpg)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create%20Azure/Create%20Azure/NO.1.8..jpg)
 
 **NO.1.9.**Next create ehdevices and ehalerts for Azure;
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create%20Azure/Create Azure/NO.1.9..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create%20Azure/Create%20Azure/NO.1.9..png)
 
 **NO.1.10.**Creating Analytics jobs, Alert job, cg4pbi job, Analytics job, LightSensor job and so on;
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create%20Azure/Create Azure/NO.1.10..png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Application/Create%20Azure/Create%20Azure/NO.1.10..png)
 
 **NO.1.11.** Hitting enter to finish the setting for Azure;
 
