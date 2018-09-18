@@ -12,7 +12,7 @@ The Sharp distance sensors are a popular choice for many projects that require a
 
 You can use this sensor to measure distance like this one on the picture.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/distance/mesure distance.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/distance/mesure%20distance.PNG)
 
 Display the value from the UV Sensor on “Output” monitor.
 
