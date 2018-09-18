@@ -43,7 +43,7 @@ As good first task we'll walk you through building a simple temperature sensing 
 
 [Click here to Download the code](https://github.com/DFRobot/Windows-10-IoT-text-code/)
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/windows 10 IoT.png)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows_10_IoT/windows_10_IoT.png)
 
 ### [**Water plant IoT system on Microsoft Azure**](https://github.com/DFRobot/WindowsIoT/wiki/Water-plant-system-by-IoT)
 
@@ -51,7 +51,7 @@ The water plant system is build by window 10 IoT. This tutoial will tell you how
 
 [Click here to Download the code](https://github.com/DFRobot/Waterplantsystem)
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows 10 IoT/Automatic watering system.jpg)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Windows_10_IoT/Automatic_watering_system.jpg)
 
 
 
