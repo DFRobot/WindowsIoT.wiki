@@ -4,7 +4,7 @@ Do you need a servo for a tiny little project? Or are you seeking for an afforda
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Mrcro Servo/6.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Mrcro%20Servo/6.PNG)
 
 ### Sample Code:
 
@@ -12,7 +12,7 @@ Do you need a servo for a tiny little project? Or are you seeking for an afforda
 
 To sweep the servo is the main function of this sample code,The angle is changed from this figure.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Mrcro Servo/7.PNG)
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Advanced/Mrcro%20Servo/7.PNG)
 
 
 #### Steps:
