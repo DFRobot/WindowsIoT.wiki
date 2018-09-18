@@ -4,7 +4,7 @@ The new soil moisture sensor uses Immersion Gold which protects the nickel from 
 
 ### Hardware Connection:
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/RaspberrySoilmoistureModule.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil%20moisture%20Module/RaspberrySoilmoistureModule.png
 )
 
 ### Sample Code:
@@ -13,21 +13,21 @@ The new soil moisture sensor uses Immersion Gold which protects the nickel from 
 
 Display the value from the Soil Moisture Sensor on “Output” monitor.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/1.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil%20moisture%20Module/1.png
 )
 
 1.If you put it in the dry soil, the value will be small.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/11.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil%20moisture%20Module/11.png
 )
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/12.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil%20moisture%20Module/12.png
 )
 
 2.If you put it in the wettest soil, the value will be larger.
 
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/21.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil%20moisture%20Module/21.png
 )
-![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil moisture Module/22.png
+![](https://github.com/DFRobot/WindowsIoT/raw/master/Resource/Image/Soil%20moisture%20Module/22.png
 )
 
 
